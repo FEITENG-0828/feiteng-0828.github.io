@@ -1,5 +1,170 @@
----
+<!-- ---
 layout: default
 title: Home
 ---
-<h1>{{ "Hello World!" | downcase }}</h1>
+<h1>{{ "Hello World!" | downcase }}</h1> -->
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            overflow: hidden;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: 'Segoe UI', 'Microsoft YaHei', sans-serif;
+            background: #000;
+            color: white;
+            position: relative;
+        }
+
+        .ink-background {
+            position: absolute;
+            top: -10%;
+            left: -10%;
+            width: 120%;
+            height: 120%;
+            z-index: -1;
+            border-radius: 50%;
+            opacity: 0.95;
+            filter: blur(12px);
+            animation: inkSpread 25s ease infinite;
+        }
+
+        .ink-layer {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+        }
+
+        .ink-layer:nth-child(1) {
+            background: radial-gradient(circle at 20% 30%, #ff00cc 0%, transparent 40%);
+            animation: float 35s ease-in-out infinite;
+        }
+
+        .ink-layer:nth-child(2) {
+            background: radial-gradient(circle at 80% 70%, #00ccff 0%, transparent 40%);
+            animation: float 40s ease-in-out infinite reverse;
+        }
+
+        .ink-layer:nth-child(3) {
+            background: radial-gradient(circle at 50% 50%, #33ff99 0%, transparent 45%);
+            animation: float 30s ease-in-out infinite;
+        }
+
+        .ink-layer:nth-child(4) {
+            background: radial-gradient(circle at 30% 80%, #ff9933 0%, transparent 40%);
+            animation: float 45s ease-in-out infinite reverse;
+        }
+
+        .content {
+            text-align: center;
+            padding: 2rem;
+            z-index: 10;
+            max-width: 90vw;
+        }
+
+        h1 {
+            font-size: clamp(3rem, 10vw, 8rem);
+            line-height: 1.1;
+            font-weight: 800;
+            letter-spacing: -0.05em;
+            text-shadow:
+                0 0 15px rgba(0, 0, 0, 0.3),
+                0 0 30px rgba(0, 0, 0, 0.2);
+            background: linear-gradient(45deg, #ffffff, #e0e0ff, #f0ccff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            color: transparent;
+            position: relative;
+        }
+
+        .subtext {
+            font-size: clamp(1.2rem, 3vw, 2rem);
+            margin-top: 1.5rem;
+            opacity: 0.9;
+            max-width: 800px;
+            line-height: 1.6;
+            background: linear-gradient(to right, #e0e0ff, #ffffff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            color: transparent;
+        }
+
+        @keyframes inkSpread {
+            0% {
+                transform: scale(0.95) rotate(0deg);
+            }
+
+            50% {
+                transform: scale(1.05) rotate(1deg);
+            }
+
+            100% {
+                transform: scale(0.95) rotate(0deg);
+            }
+        }
+
+        @keyframes float {
+            0% {
+                transform: translate(0, 0) scale(1);
+            }
+
+            25% {
+                transform: translate(-5%, 3%) scale(1.02);
+            }
+
+            50% {
+                transform: translate(3%, -4%) scale(0.98);
+            }
+
+            75% {
+                transform: translate(4%, 5%) scale(1.03);
+            }
+
+            100% {
+                transform: translate(0, 0) scale(1);
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+
+            .ink-background,
+            .ink-layer {
+                animation: none;
+                filter: blur(8px);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="ink-background">
+        <div class="ink-layer"></div>
+        <div class="ink-layer"></div>
+        <div class="ink-layer"></div>
+        <div class="ink-layer"></div>
+    </div>
+
+    <div class="content">
+        <h1>TEST</h1>
+        <p class="subtext">FEITENG</p>
+    </div>
+</body>
+
+</html>
