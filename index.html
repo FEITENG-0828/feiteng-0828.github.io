@@ -1,170 +1,52 @@
-<!-- ---
-layout: default
-title: Home
----
-<h1>{{ "Hello World!" | downcase }}</h1> -->
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="zh-CN">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Home</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            min-height: 100vh;
-            overflow: hidden;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            font-family: 'Segoe UI', 'Microsoft YaHei', sans-serif;
-            background: #000;
-            color: white;
-            position: relative;
-        }
-
-        .ink-background {
-            position: absolute;
-            top: -10%;
-            left: -10%;
-            width: 120%;
-            height: 120%;
-            z-index: -1;
-            border-radius: 50%;
-            opacity: 0.95;
-            filter: blur(12px);
-            animation: inkSpread 25s ease infinite;
-        }
-
-        .ink-layer {
-            position: absolute;
-            width: 100%;
-            height: 100%;
-            border-radius: 50%;
-        }
-
-        .ink-layer:nth-child(1) {
-            background: radial-gradient(circle at 20% 30%, #ff00cc 0%, transparent 40%);
-            animation: float 35s ease-in-out infinite;
-        }
-
-        .ink-layer:nth-child(2) {
-            background: radial-gradient(circle at 80% 70%, #00ccff 0%, transparent 40%);
-            animation: float 40s ease-in-out infinite reverse;
-        }
-
-        .ink-layer:nth-child(3) {
-            background: radial-gradient(circle at 50% 50%, #33ff99 0%, transparent 45%);
-            animation: float 30s ease-in-out infinite;
-        }
-
-        .ink-layer:nth-child(4) {
-            background: radial-gradient(circle at 30% 80%, #ff9933 0%, transparent 40%);
-            animation: float 45s ease-in-out infinite reverse;
-        }
-
-        .content {
-            text-align: center;
-            padding: 2rem;
-            z-index: 10;
-            max-width: 90vw;
-        }
-
-        h1 {
-            font-size: clamp(3rem, 10vw, 8rem);
-            line-height: 1.1;
-            font-weight: 800;
-            letter-spacing: -0.05em;
-            text-shadow:
-                0 0 15px rgba(0, 0, 0, 0.3),
-                0 0 30px rgba(0, 0, 0, 0.2);
-            background: linear-gradient(45deg, #ffffff, #e0e0ff, #f0ccff);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            background-clip: text;
-            color: transparent;
-            position: relative;
-        }
-
-        .subtext {
-            font-size: clamp(1.2rem, 3vw, 2rem);
-            margin-top: 1.5rem;
-            opacity: 0.9;
-            max-width: 800px;
-            line-height: 1.6;
-            background: linear-gradient(to right, #e0e0ff, #ffffff);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            background-clip: text;
-            color: transparent;
-        }
-
-        @keyframes inkSpread {
-            0% {
-                transform: scale(0.95) rotate(0deg);
-            }
-
-            50% {
-                transform: scale(1.05) rotate(1deg);
-            }
-
-            100% {
-                transform: scale(0.95) rotate(0deg);
-            }
-        }
-
-        @keyframes float {
-            0% {
-                transform: translate(0, 0) scale(1);
-            }
-
-            25% {
-                transform: translate(-5%, 3%) scale(1.02);
-            }
-
-            50% {
-                transform: translate(3%, -4%) scale(0.98);
-            }
-
-            75% {
-                transform: translate(4%, 5%) scale(1.03);
-            }
-
-            100% {
-                transform: translate(0, 0) scale(1);
-            }
-        }
-
-        @media (prefers-reduced-motion: reduce) {
-
-            .ink-background,
-            .ink-layer {
-                animation: none;
-                filter: blur(8px);
-            }
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FEITENG</title>
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/css/site.css">
 </head>
-
 <body>
-    <div class="ink-background">
-        <div class="ink-layer"></div>
-        <div class="ink-layer"></div>
-        <div class="ink-layer"></div>
-        <div class="ink-layer"></div>
-    </div>
 
-    <div class="content">
-        <h1>TEST</h1>
-        <p class="subtext">FEITENG</p>
-    </div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="block-icon" viewBox="0 0 16 16">
+    <polygon points="8,1 15,5 8,9 1,5" fill="#a0cdee"/>
+    <polygon points="1,5 8,9 8,15 1,11" fill="#0a4b80"/>
+    <polygon points="15,5 8,9 8,15 15,11" fill="#003a69"/>
+    <rect x="4" y="6" width="2" height="2" fill="#ffb84d"/>
+    <rect x="10" y="8" width="2" height="2" fill="#deedf7"/>
+    <rect x="3" y="9" width="1" height="1" fill="#ffb84d"/>
+    <rect x="11" y="12" width="2" height="1" fill="#a0cdee"/>
+  </symbol>
+</svg>
+
+<header class="site-header">
+  <span class="lamp" aria-hidden="true"></span>
+  <h1 class="site-title">FEITENG</h1>
+</header>
+
+<main>
+  <div class="card-grid">
+    <a class="section-card" href="/mcsr/">
+      <svg class="section-icon" aria-hidden="true"><use href="#block-icon"/></svg>
+      <h2 class="section-name">MCSR</h2>
+      <p class="section-desc">Minecraft Speedrun 记录与资料</p>
+      <span class="tag">建设中</span>
+    </a>
+    <div class="planned-card" aria-disabled="true">规划中</div>
+    <div class="planned-card" aria-disabled="true">规划中</div>
+    <div class="planned-card" aria-disabled="true">规划中</div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <span>© 2026 FEITENG</span>
+  <nav>
+    <a href="https://github.com/FEITENG-0828/feiteng-0828.github.io" target="_blank" rel="noopener">GitHub 仓库</a>
+    <a href="https://github.com/FEITENG-0828" target="_blank" rel="noopener">GitHub 主页</a>
+  </nav>
+</footer>
+
 </body>
-
 </html>
