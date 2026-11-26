@@ -1,0 +1,543 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第 3 章 下界（第一部分） · MCSR 指南 · FEITENG</title>
+<link rel="icon" href="/assets/site/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site/site.css">
+</head>
+<body class="theme-nether">
+
+<header class="page-top">
+  <a class="back-link" href="/mcsr/">← 返回指南目录</a>
+</header>
+
+<main class="article">
+  <h1 class="article-title">第 3 章：下界（第一部分）</h1>
+  <p class="article-en-title">Chapter 3: The Nether Part 1</p>
+
+  <p>欢迎来到《终极 Minecraft 速通指南》第 3 章。本章讲下界。下界是 Minecraft 速通中最关键、影响最大的部分，因此这部分会拆成两章以求尽量详细。本章会讲进入下界后立刻要做什么、怎么做 E-Ray 与饼图侦察，并详细讲解 4 种堡垒遗迹中的 2 种路线。</p>
+
+  <h2>总体概览</h2>
+  <p>在下界要寻找两种结构：堡垒遗迹与下界要塞。标准 Minecraft 速通中，这两种结构都是通关必需的。堡垒遗迹有 4 种类型：居住区、疣猪兽棚、桥与藏宝室，除某些疣猪兽棚变种外，它们大致同样可行。玩家利用堡垒遗迹获取末影珍珠、线、黑曜石、防火效果，以及通过交易金锭获得的其他资源。当前主流玩法要求快速挖取金块，把猪灵引到交易洞里，同时从堡垒遗迹的箱子里拿资源。</p>
+  <p>下界要塞的结构较简单，但对通关同样重要。要塞里有两个烈焰人刷怪笼可以寻找，用来击杀烈焰人获得烈焰棒并制作末影之眼。要塞有“好”与“坏”的部分，这部分会在下界指南第二篇里详细讲。</p>
+  <p><strong>本章所有内容都假设你已经读完《终极速通指南》前两章。如果还没有，请先回到第 1 章与第 2 章。</strong></p>
+
+  <h2>E-Ray</h2>
+  <p>下界里首先要了解的技术叫 E-Ray。E-Ray 利用 F3 菜单中的“e”计数器，它显示当前视野与整个渲染范围内有多少实体。下面这段视频详细讲解如何用 E-Ray 辨认堡垒遗迹，以及如何判断堡垒遗迹的距离。</p>
+
+  <div class="video-embed">
+    <iframe src="https://www.youtube.com/embed/7Q5zxSbtSUY?start=0" title="E-Ray 寻找堡垒遗迹" loading="lazy" allowfullscreen></iframe>
+  </div>
+  <p><a href="https://www.youtube.com/watch?v=7Q5zxSbtSUY" target="_blank" rel="noopener">在 YouTube 上打开这段视频</a></p>
+
+  <h2>饼图侦察</h2>
+  <p>饼图侦察（Pie Charting，也叫 Pie-Ray）是下界中另一项非常重要的技能。E-Ray 用于寻找堡垒遗迹，饼图侦察则是同样的思路，用来寻找下界要塞。它使用的不是 e 计数器，而是饼图中 tick.level.entities.blockentities 这一部分（与寻找村庄的钟、熔炉时相同），用来定位刷怪笼，具体说是下界要塞里的烈焰人刷怪笼。</p>
+  <p>这个策略的缺点是下界还有另一种刷怪笼：藏宝室底部的岩浆怪刷怪笼。可以通过结合 E-Ray 与饼图侦察来避免误判：确认目标方向上的刷怪笼是否同时伴随一个很大的 E-Ray 峰值。</p>
+  <p>下面这段视频详细讲解饼图侦察的基础，以及如何识别藏宝室的刷怪笼。</p>
+
+  <div class="video-embed">
+    <iframe src="https://www.youtube.com/embed/Jdv0JnKp-tY?start=0" title="饼图侦察基础" loading="lazy" allowfullscreen></iframe>
+  </div>
+  <p><a href="https://www.youtube.com/watch?v=Jdv0JnKp-tY" target="_blank" rel="noopener">在 YouTube 上打开这段视频</a></p>
+
+  <h3>进阶饼图侦察</h3>
+  <p>有时斜向读取饼图会非常别扭。顶尖玩家 marin 做了一段视频，帮助玩家更深入地理解这一点。</p>
+
+  <div class="video-embed">
+    <iframe src="https://www.youtube.com/embed/fw0KzXyEFtY?start=0" title="进阶饼图侦察" loading="lazy" allowfullscreen></iframe>
+  </div>
+  <p><a href="https://www.youtube.com/watch?v=fw0KzXyEFtY" target="_blank" rel="noopener">在 YouTube 上打开这段视频</a></p>
+
+  <h2>象限</h2>
+  <p>Minecraft 中各个维度的结构都按象限生成。在下界，要塞与堡垒遗迹共用同一种象限，也就是一个 432 格（27 区块）的区域，向各个方向无限重复。这些象限在角落附近还有一圈 64 格宽、不能生成结构的区域，下图展示了这套布局。</p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-3/img-01.webp" alt="下界象限示意图：432 格结构区域与角落 64 格禁生成区域" loading="lazy">
+    <figcaption><a href="https://cdn.metafy.gg/uploads/store/account_attachment/ef122c13-5f01-4ed5-ab3f-a7811e780e30/attachment/491874e2359547d9f850579a929a1271.png" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <p>了解象限很重要，因为每个象限里只能生成一种结构（堡垒遗迹或要塞）。速通中大多数时候只会用到前 4 组象限，也就是 +、+、-、- 的 4 种组合（+,+ | +,- | -,+ | -,-）。</p>
+  <p>虽然进阶策略已经基本不再依赖象限，但理解它的工作方式仍然重要，因为某些少见情况下象限知识会对一局速通产生很大影响。</p>
+
+  <h2>猪灵 AI</h2>
+  <p>学习堡垒遗迹之前，先理解 Minecraft 的猪灵 AI。对速通重要的猪灵 AI 主要有 3 个方面：如何吸引猪灵注意、猪灵仇恨的 3 个等级，以及它们的 AI 记录新信息所需的时间。</p>
+
+  <h3>吸引注意</h3>
+  <p>大多数含金物品（并非全部）都可以丢出去吸引猪灵。下面是 Minecraft Wiki 列出的能吸引猪灵的物品。</p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-3/img-02.webp" alt="Minecraft Wiki 列出的可吸引猪灵的含金物品清单" loading="lazy">
+    <figcaption><a href="https://cdn.metafy.gg/uploads/store/account_attachment/e3061e6b-d5e3-4cc7-9231-314536664b94/attachment/9c6e882445ece795d5726c847a7080f1.png" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <p>镶金黑石是堡垒遗迹箱子里最常见的吸引物，想在不损失金锭的情况下吸引猪灵时非常方便。猪灵获得视线后，最多需要一秒才能发现丢出的吸引物（下面的一秒规则会详细讲）。想让猪灵立刻被吸引，唯一的方法是用金锭右键点击它。</p>
+
+  <video autoplay loop muted playsinline>
+    <source src="/assets/mcsr/chapter-3/clip-01.mp4" type="video/mp4">
+  </video>
+  <p><a href="https://media.tenor.com/T4Qp0DhkArEAAAP1/piglin.mp4" target="_blank" rel="noopener">查看原动图</a></p>
+
+  <h3>猪灵仇恨</h3>
+  <p>猪灵仇恨分为 3 个等级。</p>
+  <p>等级 1 由猪灵在 16 格内看到没有穿金装备的玩家触发。只有玩家离开猪灵视线、玩家穿上金装备，或猪灵被金物品吸引时，仇恨才会解除。</p>
+
+  <video autoplay loop muted playsinline>
+    <source src="/assets/mcsr/chapter-3/clip-02.mp4" type="video/mp4">
+  </video>
+  <p><a href="https://media.tenor.com/wAs2TdrIu7oAAAP1/piglin.mp4" target="_blank" rel="noopener">查看原动图</a></p>
+
+  <p>等级 2 由玩家在猪灵 16 格内破坏金块或容器（最常见的是箱子）触发，或者玩家在与猪灵保持视线时打开容器触发。猪灵被金物品吸引时会暂时丢失仇恨，但会一直保持等级 2 仇恨，直到获得仇恨满 30 秒。等级 2 不会覆盖等级 1；其他情况下，更高等级会覆盖更低等级。</p>
+
+  <video autoplay loop muted playsinline>
+    <source src="/assets/mcsr/chapter-3/clip-03.mp4" type="video/mp4">
+  </video>
+  <p><a href="https://media.tenor.com/xlYbb87Suj4AAAP1/piglin.mp4" target="_blank" rel="noopener">查看原动图</a></p>
+
+  <p>很多时候，你想让猪灵获得仇恨时，它们正被金物品吸引。如果你用等级 2 触发仇恨，这些被吸引的猪灵不会获得仇恨，即使吸引结束也不会。</p>
+  <p>但等级 3 不同：等级 3 仇恨猪灵 16 格内被吸引的猪灵，会在吸引结束后获得等级 2 仇恨。因此，如果想在猪灵被吸引时让它们仇恨，应该用等级 3 而不是等级 2，这样被吸引的猪灵也会算进去。</p>
+  <p>等级 3 由玩家伤害猪灵触发，最常见的是用拳头打，也可以用 TNT（注意用按钮、压力板或其他红石元件点燃的 TNT 不会被游戏判定为玩家点燃，不会让附近猪灵仇恨）。</p>
+  <p>猪灵获得等级 3 仇恨时，它 16 格半径内的所有猪灵会获得持续 30 秒的等级 2 仇恨。等级 3 猪灵无法被吸引，也不能交易金锭。等级 3 仇恨会在玩家伤害猪灵后持续 20 秒，随后转为 10 秒等级 2 仇恨，总共 30 秒。</p>
+  <p>等级 3 猪灵在这 20 秒内不能用右键交易金锭，但 10 秒后可以交易脚边的金锭。拿剑与拿弩的猪灵略有不同：拿弩的猪灵如果与玩家保持视线，会像普通情况一样 20 秒内不交易脚边金锭；一旦视线断开，它们会在 10 秒后交易脚边的金锭。</p>
+
+  <h3>一秒规则</h3>
+  <p>猪灵 AI 有几个方面每秒才更新一次，包括所有与视线有关的行为，例如获得和失去等级 1 仇恨（用金锭右键除外），以及对吸引物做出反应。玩家打开箱子时猪灵获得等级 2 仇恨也遵循这一点。</p>
+  <p>如果猪灵在上一次 AI 更新时与玩家有视线，那么即使打开箱子时已经没有视线，它仍会获得等级 2 仇恨。</p>
+  <p>猪灵必须先记录到与玩家有视线才能攻击玩家，由于一秒规则，如果你刚刚进入视线，常常可以直接穿过猪灵而不被攻击。</p>
+  <p>这条一秒规则非常反直觉，也不容易内化，但理解它对避免不必要的伤害与误触仇恨非常重要。</p>
+
+  <h2>堡垒遗迹（第一部分）</h2>
+  <h3>堡垒遗迹识别</h3>
+  <p>要规划堡垒遗迹路线，首先要知道怎么识别它。确定堡垒遗迹类型之后，还要知道怎么走到路线起点。所有堡垒遗迹都有各自的特征，随着速通经验积累，你就能记住它们。本章会讲藏宝室与居住区两种堡垒遗迹。</p>
+
+  <h2>藏宝室</h2>
+  <p>藏宝室是速通中最快的堡垒遗迹之一，但因为节奏快、移动难度高，也被认为是最危险的堡垒遗迹之一。它也是最容易辨认的堡垒遗迹之一：整个结构分成两部分，由一座桥连接。</p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-3/img-03.webp" alt="藏宝室的外观（一）：由桥连接的两部分结构" loading="lazy">
+    <figcaption><a href="https://cdn.metafy.gg/uploads/store/account_attachment/25334259-0a5a-466f-ad31-96392fdd8eb2/attachment/746b65dff62688c1fbf038fff72cacdf.png" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-3/img-04.webp" alt="藏宝室的外观（二）" loading="lazy">
+    <figcaption><a href="https://cdn.metafy.gg/uploads/store/account_attachment/531dc431-0fbc-4955-af26-5853a810b631/attachment/3c193be3f9e98dc85849572a39d11852.png" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-3/img-05.webp" alt="藏宝室的外观（三）" loading="lazy">
+    <figcaption><a href="https://cdn.metafy.gg/uploads/store/account_attachment/54fa324f-130c-486d-9331-1e040e8d0320/attachment/a3559fd52803c91448f4d5a706a05ad4.png" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-3/img-06.webp" alt="藏宝室的外观（四）" loading="lazy">
+    <figcaption><a href="https://cdn.metafy.gg/uploads/store/account_attachment/021ad2b5-9e1c-403c-8dc1-c375bf00f4b5/attachment/75b534d53f7a27fc7cbe916def0f6a81.png" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <p>右侧是堡垒遗迹的立方体部分，从外面看就是一个大立方体。立方体内部有很多复杂且随机的区域，但主要的固定部分是靠近底部的岩浆怪刷怪笼。</p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-3/img-07.webp" alt="藏宝室立方体部分的入口与内部结构" loading="lazy">
+    <figcaption><a href="https://cdn.metafy.gg/uploads/store/account_attachment/dfc8f61f-e36c-4979-b23d-50a79eec3960/attachment/5c06fda9454ac574b6b0f5979860bb1c.png" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <p>还有紧挨着刷怪笼、位于立方体底部正中的金块。</p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-3/img-08.webp" alt="藏宝室底部中央的岩浆怪刷怪笼与金块" loading="lazy">
+    <figcaption><a href="https://cdn.metafy.gg/uploads/store/account_attachment/ffce5d35-8f37-41e8-b06e-54442bb80aac/attachment/c5089910c9e65422b7419630c7ccd1d1.png" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <p>接下来看堡垒遗迹的桥部分。它连接立方体与藏宝室城墙，桥上有两个金块，桥下是熔岩湖。</p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-3/img-09.webp" alt="藏宝室的桥与桥上的金块" loading="lazy">
+    <figcaption><a href="https://cdn.metafy.gg/uploads/store/account_attachment/aae5fa51-d61a-43c2-ba3b-7434914a99cb/attachment/0eadc6fb1c33839ed37dcce1236488b5.png" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-3/img-10.webp" alt="藏宝室桥下的熔岩湖" loading="lazy">
+    <figcaption><a href="https://cdn.metafy.gg/uploads/store/account_attachment/3682d658-a965-4f1b-938e-b05eb2cf008c/attachment/e193b5b732c20f438cf86ff556497aa0.png" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <p>最后，桥连接到藏宝室城墙。可以通过城墙高度以及这些三角形楼梯段来辨认。</p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-3/img-11.webp" alt="藏宝室的城墙与三角形楼梯段" loading="lazy">
+    <figcaption><a href="https://cdn.metafy.gg/uploads/store/account_attachment/83b2be09-3e67-4f09-97d1-805bdf3ef1f9/attachment/386f4385571f767b6f5c51b47b3171bd.png" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <p>从背面可以看到顶部附近露出的金块，以及城墙上的梳齿状花纹。</p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-3/img-12.webp" alt="从背面看藏宝室：顶部金块与梳齿状花纹" loading="lazy">
+    <figcaption><a href="https://cdn.metafy.gg/uploads/store/account_attachment/60165a73-306a-4570-9ece-fbbfea6bc0b2/attachment/ef01f3cec2ec7e107a11cf4bca8c3424.png" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <p>右侧城墙在接近顶部的位置有两个箱子。</p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-3/img-13.webp" alt="藏宝室右侧城墙顶部的两个箱子" loading="lazy">
+    <figcaption><a href="https://cdn.metafy.gg/uploads/store/account_attachment/f4d46171-316e-4f31-a7b8-359739e538ff/attachment/e5f7e14081b7ec634260082cc84ff709.png" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <p>左侧城墙在接近顶部的位置有一个大型箱子。</p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-3/img-14.webp" alt="藏宝室左侧城墙顶部的大型箱子" loading="lazy">
+    <figcaption><a href="https://cdn.metafy.gg/uploads/store/account_attachment/526d8c7b-a8be-44fc-827c-5c6b6fc6ce0c/attachment/437a0e916f396e4938b47d7fd59b55bf.png" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <p>每侧城墙顶部都有一堵墙，所有金块都在墙后面。</p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-3/img-15.webp" alt="藏宝室城墙顶部的墙与墙后的金块" loading="lazy">
+    <figcaption><a href="https://cdn.metafy.gg/uploads/store/account_attachment/129d3467-7e7f-4222-b22d-e066e903c2f5/attachment/a466bc60b4c9d21d2a2ed56c976739eb.png" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <h2>路线规划</h2>
+  <p>这条路线目标是把如此困难的堡垒遗迹变得尽量稳定。和所有路线一样，思路是让尽可能多的猪灵开始交易尽可能多的金块。要在堡垒遗迹练习地图里练这条路线，把 bastion 设为 Treasure，spawnpoint 设为 Lava Basin，spawnpoint distance 设为 0，关闭地形，其余设置默认即可。强烈建议先在创造模式里跑几遍，记住要破坏哪些方块、金块在哪里，同时不用担心猪灵。这条路线需要的物品栏包括基础工具、方块、食物、工作台与木头（也建议在快捷栏放一条船和一个水桶）。</p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-3/img-16.webp" alt="藏宝室路线的推荐物品栏" loading="lazy">
+    <figcaption><a href="https://cdn.metafy.gg/uploads/store/account_attachment/70e65f66-3799-4268-b1b8-02210e08719b/attachment/904989091fb8a2a050c1742550ff5a28.png" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <p>这条路线建议带 28 个方块左右。路线从藏宝室桥开始。如果你有盔甲，可以跳过桥上的金块：少几个猪灵与两个金块没关系，只要能大幅提高稳定性。新手安全搜刮藏宝室桥的方法涉及一些基础跑酷与放方块。路线开始时先拿桥上的两个金块，制作金头盔，然后跑上楼梯并挖掉特定方块，让猪灵能跟着你上来。快到顶部时打开两侧城墙之间的墙，把两边连通。接着到堡垒遗迹顶部做 1×1 的猪灵坑并挖掉所有金块。拿完两侧城墙顶部的金块后，搜刮所有箱子并检查猪灵交易。</p>
+
+  <div class="video-embed">
+    <iframe src="https://www.youtube.com/embed/gf4nge2Ki7A?start=0" title="藏宝室新手路线" loading="lazy" allowfullscreen></iframe>
+  </div>
+  <p><a href="https://www.youtube.com/watch?v=gf4nge2Ki7A" target="_blank" rel="noopener">在 YouTube 上打开这段视频</a></p>
+
+  <p>新手藏宝室路线练熟后大约两分钟能完成。熟练之后应该换到中级藏宝室路线，它的移动速度快得多，操作也稍有风险。</p>
+
+  <div class="video-embed">
+    <iframe src="https://www.youtube.com/embed/9IPQML-9eHk?start=0" title="藏宝室中级路线" loading="lazy" allowfullscreen></iframe>
+  </div>
+  <p><a href="https://www.youtube.com/watch?v=9IPQML-9eHk" target="_blank" rel="noopener">在 YouTube 上打开这段视频</a></p>
+
+  <p>中级藏宝室路线是多数速通玩家的选择，速度很快。它与顶级藏宝室路线的区别只在细节操作上，我会在顶级藏宝室路线视频里说明。<strong>视频描述里还有更详细的说明与更新。</strong></p>
+
+  <div class="video-embed">
+    <iframe src="https://www.youtube.com/embed/Cy3HjGFLPMs?start=0" title="藏宝室顶级路线" loading="lazy" allowfullscreen></iframe>
+  </div>
+  <p><a href="https://www.youtube.com/watch?v=Cy3HjGFLPMs" target="_blank" rel="noopener">在 YouTube 上打开这段视频</a></p>
+
+  <p>这类教程能教的内容有限，进一步学习最好的方式是观看顶尖玩家怎么规划藏宝室路线；由于随机情况非常多，视频里可能有些内容没有讲到。</p>
+  <p>前面提到藏宝室底部有岩浆怪刷怪笼，会被误认为烈焰人刷怪笼，最好的处理是破坏刷怪笼。底部藏宝室非常危险，所以要采取很多预防措施，例如下挖前先喝抗火药水、确保桥上挂了末影珍珠。下面这段视频讲如何高效且安全地挖掉藏宝室的刷怪笼。</p>
+
+  <div class="video-embed">
+    <iframe src="https://www.youtube.com/embed/SbkwbhYC2TQ?start=0" title="藏宝室底部刷怪笼的处理" loading="lazy" allowfullscreen></iframe>
+  </div>
+  <p><a href="https://www.youtube.com/watch?v=SbkwbhYC2TQ" target="_blank" rel="noopener">在 YouTube 上打开这段视频</a></p>
+
+  <p>在藏宝室拿备用金块是必备技能，因为只靠顶部金块常常无法完成所有交易。这会用到非常危险的藏宝室底部区域，因此要采取所有能采取的预防措施。</p>
+
+  <div class="video-embed">
+    <iframe src="https://www.youtube.com/embed/iPfwsaseLuo?start=0" title="藏宝室底部备用金块" loading="lazy" allowfullscreen></iframe>
+  </div>
+  <p><a href="https://www.youtube.com/watch?v=iPfwsaseLuo" target="_blank" rel="noopener">在 YouTube 上打开这段视频</a></p>
+
+  <p>还有更进阶的搜刮底部藏宝室方式，这里也会讲，但它们不是必须学的，只是可以应用的小优势。</p>
+
+  <div class="video-embed">
+    <iframe src="https://www.youtube.com/embed/ymHKDuC-Mo0?start=0" title="进阶搜刮底部藏宝室" loading="lazy" allowfullscreen></iframe>
+  </div>
+  <p><a href="https://www.youtube.com/watch?v=ymHKDuC-Mo0" target="_blank" rel="noopener">在 YouTube 上打开这段视频</a></p>
+
+  <p>藏宝室还有一个重要决策：破坏刷怪笼，还是直接去找要塞。这个决定涉及很多考虑，下面说明如何在当下做出最好的选择。</p>
+  <p>首先是让自己占据有利条件。前往堡垒遗迹的路上就要留意要塞，如果堡垒遗迹是藏宝室，这件事就重要得多。一旦确认是藏宝室，无论通过实体数量判断（参见堡垒遗迹实体教程）还是直接看到藏宝室，都应该立刻记下它所在的象限，并开始朝其他 3 个象限观察。藏宝室很高，路线中从顶部向外看，经常能获得寻找要塞的绝佳视野。</p>
+  <p>最后是 MCSR Ranked 专属建议：Ranked 保证堡垒遗迹 16 区块内有一个地形开阔的要塞，因此可以通过观察开阔地形、并计算所在象限坐标，大幅提高找对方向的可能性。例如堡垒遗迹在 0,0 时，要塞在 0 -64 到 256 -256 与 -64 0 到 -256 256 的概率相同；如果堡垒遗迹在 x0 z100，则要塞更可能在相邻的 x 象限，因为要塞可能在 0 -64 到 256 -156，也可能在 -64 0 到 -256 356，从而提高了找到要塞的概率。</p>
+
+  <h3>额外技巧</h3>
+  <p>有时从堡垒遗迹立方体部分搜刮箱子是获得黑曜石最快的方式。检查这些箱子有几种方法。箱子分两层生成：上层位于 y59，以及最底层。每一层每侧最多生成一个箱子，总共最多 8 个。定位上层箱子的方法是寻找墙中间 2×3 的玄武岩，箱子在它上方偏左的 y59 位置。</p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-3/img-17.webp" alt="藏宝室立方体墙上的 2×3 玄武岩花纹，用于定位上层箱子" loading="lazy">
+    <figcaption><a href="https://cdn.metafy.gg/uploads/store/account_attachment/a4a8a06a-8b15-41d5-bf10-b54084c25461/attachment/7c353e755667809cc09142dd7bf9fef3.png" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-3/img-18.webp" alt="上层箱子所在位置的示意" loading="lazy">
+    <figcaption><a href="https://cdn.metafy.gg/uploads/store/account_attachment/f9bf6115-a3bc-486f-b984-420b79f6fdfc/attachment/9343784318f0344bb6c7949f9a2a2d05.png" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <p>找上层箱子的另一种方式是在熔岩湖时看右侧的墙，从墙中间挖进去，有机会找到箱子；如果顺路，值得检查。</p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-3/img-19.webp" alt="从熔岩湖一侧的墙中间挖入寻找上层箱子" loading="lazy">
+    <figcaption><a href="https://cdn.metafy.gg/uploads/store/account_attachment/b342756d-acb4-45c8-9b11-20c0f88ee079/attachment/bedca0b6fa9cbca87c491dce89dc1068.png" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-3/img-20.webp" alt="挖入墙体后找到的上层箱子" loading="lazy">
+    <figcaption><a href="https://cdn.metafy.gg/uploads/store/account_attachment/c36924b9-5799-42e8-aa53-fd28313a336c/attachment/b7fcd8633a73b4f3697e0678bc6e4d82.png" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <p>找下层箱子的方法是寻找悬挂的灯笼，箱子在下方偏右。</p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-3/img-21.webp" alt="悬挂的灯笼，用于定位下层箱子" loading="lazy">
+    <figcaption><a href="https://cdn.metafy.gg/uploads/store/account_attachment/a3a9ec81-e44d-4fb5-9e7f-4a26eded7353/attachment/3c84e7a4ad696e15d82214d70c02e70a.png" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-3/img-22.webp" alt="灯笼下方偏右的下层箱子位置" loading="lazy">
+    <figcaption><a href="https://cdn.metafy.gg/uploads/store/account_attachment/ef4fa0f7-3042-408a-850b-5b3c350ce940/attachment/fed63d72b1d9a285aeb10590a644a94a.png" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <p>下层没有箱子时看起来是这样：有灯笼，但没有挂在锁链上。</p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-3/img-23.webp" alt="下层没有箱子时的样子：灯笼没有挂在锁链上" loading="lazy">
+    <figcaption><a href="https://cdn.metafy.gg/uploads/store/account_attachment/662a97b1-24ca-4fa4-bb77-af079b91ad61/attachment/edea7a9b77a38b52c6a6025dde8f71a1.png" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <p>还有一些识别技巧：寻找藏宝室里的这些凹陷。它们的样子很独特，对判断堡垒遗迹是否被完全掩埋有很大帮助。</p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-3/img-24.webp" alt="藏宝室外墙上的凹陷特征（一）" loading="lazy">
+    <figcaption><a href="https://cdn.metafy.gg/uploads/store/account_attachment/7aab977d-23d5-4a8c-8884-bb3f1c1e4db2/attachment/8fdc79d728633c8afa12964ec732aea4.png" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-3/img-25.webp" alt="藏宝室外墙上的凹陷特征（二）" loading="lazy">
+    <figcaption><a href="https://cdn.metafy.gg/uploads/store/account_attachment/d57aed0f-c016-4e19-aa29-aa1d525c797c/attachment/1ede81b0bf4177844d5cffd85e1ae544.png" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <p>也可以从藏宝室背面爬进堡垒遗迹并向上攀爬，以节省方块：从下层挖开裂纹，或从上层的黑石与磨制黑石砖连接处挖进去。</p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-3/img-26.webp" alt="从藏宝室背面下层挖开裂纹进入" loading="lazy">
+    <figcaption><a href="https://cdn.metafy.gg/uploads/store/account_attachment/e5d54de6-a5bb-447d-a011-c0c9b7a3fbfc/attachment/a3788e1f15cc1d8767f32e4b6e5e8a3d.png" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-3/img-27.webp" alt="从藏宝室背面下层进入的位置示意" loading="lazy">
+    <figcaption><a href="https://cdn.metafy.gg/uploads/store/account_attachment/3bbc403d-16fa-472c-af8e-f91bb428b59e/attachment/dc526970b21757323667346d9bdd9d0f.png" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-3/img-28.webp" alt="从藏宝室背面上层黑石与磨制黑石砖连接处挖入" loading="lazy">
+    <figcaption><a href="https://cdn.metafy.gg/uploads/store/account_attachment/641001ff-9610-4f4b-b623-9b817c2db8ec/attachment/b3e52741f8c3b7cdb4d4179112b0e8b3.png" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-3/img-29.webp" alt="从藏宝室背面上层进入的位置示意" loading="lazy">
+    <figcaption><a href="https://cdn.metafy.gg/uploads/store/account_attachment/e0ff844c-a040-4b2d-ab3e-b72a559d2586/attachment/939ceb3cdc81068c32ace4f5059c7d48.png" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <h2>居住区</h2>
+  <p>居住区是最稳定的一种，速度也非常快。它还有另一个优点：路线可以从堡垒遗迹顶部或底部开始。居住区同样有两个主要部分：两侧城墙与外层居住区。</p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-3/img-30.webp" alt="居住区的整体外观（一）" loading="lazy">
+    <figcaption><a href="https://cdn.metafy.gg/uploads/store/account_attachment/c92a418b-2fd5-4562-97c8-13db8fe3acf0/attachment/2116e1ff6e555be5fa755d8fe3bee7b9.png" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-3/img-31.webp" alt="居住区的整体外观（二）" loading="lazy">
+    <figcaption><a href="https://cdn.metafy.gg/uploads/store/account_attachment/83d37c39-f694-48c0-8a48-6b483de48621/attachment/82b45c2a22cea780057b3a55a2e30e27.png" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <p>从外层居住区往里看，右侧城墙顶部有一个大型箱子与一个普通箱子。</p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-3/img-32.webp" alt="居住区右侧城墙顶部的箱子" loading="lazy">
+    <figcaption><a href="https://cdn.metafy.gg/uploads/store/account_attachment/df67dbdc-8280-41a1-ae96-fc78eaf68355/attachment/c2a86ef1fd9ec05c095ed34482aed701.png" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <p>左侧城墙有 33% 的概率是废墟、单箱或三箱之一：废墟没有箱子，单箱有一个箱子，三箱有一个大型箱子加一个普通箱子。</p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-3/img-33.webp" alt="居住区左侧城墙的废墟形态" loading="lazy">
+    <figcaption><a href="https://cdn.metafy.gg/uploads/store/account_attachment/74d8223b-619a-4403-90ae-d0bb64fe2b52/attachment/f48dcc67a30e1ac2db4343dbb206c74d.png" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-3/img-34.webp" alt="居住区左侧城墙的单箱形态" loading="lazy">
+    <figcaption><a href="https://cdn.metafy.gg/uploads/store/account_attachment/fbec3ea3-6613-4ca6-b7ce-1ff9fb63aa4a/attachment/d28bc906b2733fa1616e2022f99890fa.png" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-3/img-35.webp" alt="居住区左侧城墙的三箱形态" loading="lazy">
+    <figcaption><a href="https://cdn.metafy.gg/uploads/store/account_attachment/b07bcd06-0add-479e-a0a0-96d8bf6dfd54/attachment/b2ac40686024c6e53e96b9d6cfb57686.png" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <p>当堡垒遗迹被掩埋时，右侧城墙会在三箱位置从地形中切出一个非常明显的缺口，看起来像这样。</p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-3/img-36.webp" alt="被掩埋的居住区在右侧城墙处形成的缺口" loading="lazy">
+    <figcaption><a href="https://cdn.metafy.gg/uploads/store/account_attachment/f9012ad5-1b95-4b49-addc-aeb99287ab53/attachment/05e305ccf686e9408678d81a24b832ba.png" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <p>继续往下走，沿着楼梯前进，根据选择的路会到达金块或一个大型箱子。</p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-3/img-37.webp" alt="居住区楼梯路线通向金块或箱子的分岔" loading="lazy">
+    <figcaption><a href="https://cdn.metafy.gg/uploads/store/account_attachment/11f17b03-4d2f-4ca6-8cb7-fc2877fe0cd6/attachment/c0f33e23a9badca55ca1699183e929e6.png" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-3/img-38.webp" alt="居住区楼梯下方的金块位置" loading="lazy">
+    <figcaption><a href="https://cdn.metafy.gg/uploads/store/account_attachment/45332b30-ffbd-41db-9eca-1e6e2bb48a04/attachment/32f2c4a691c528a2549c391a11a869d3.png" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-3/img-39.webp" alt="居住区右侧城墙底部的大型箱子" loading="lazy">
+    <figcaption><a href="https://cdn.metafy.gg/uploads/store/account_attachment/9cd94905-ce46-4ab8-ad81-c7784d15f71f/attachment/37fecc5bcc4470484f5a7b8a0beb50ac.png" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <p>右侧城墙底部的这个大型箱子始终存在，因此仅右侧城墙就有 5 个保证出现的箱子。</p>
+  <p>外层居住区中央有一片灵魂沙，周围是方形排列的随机区域。</p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-3/img-40.webp" alt="居住区外层中央的灵魂沙区域" loading="lazy">
+    <figcaption><a href="https://cdn.metafy.gg/uploads/store/account_attachment/575c020b-6d24-4c60-8bcf-afcab23c46bd/attachment/30280ed32121effa57ba12b7868a1478.png" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <p>中央还有一个保证生成的箱子。</p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-3/img-41.webp" alt="居住区外层正中央的箱子" loading="lazy">
+    <figcaption><a href="https://cdn.metafy.gg/uploads/store/account_attachment/f9f3341b-0eb7-4df3-8272-2bf30cfcbc1c/attachment/10a3e3b1619e1c31b1e8ed0b7d7725aa.png" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <h2>路线规划</h2>
+  <p>新手居住区只学一条路线，并尽量跑得稳定。根据有没有盔甲分两种情况。如果有盔甲，直接到居住区顶部搜刮箱子，然后从中间的金块开始路线并交易。如果没有盔甲，目标就是尽快拿到盔甲，才能安全开始路线。拿盔甲的位置有两个：最顶部的三箱，或最底部的大型箱子；具体搜刮方式取决于地形与堡垒遗迹的关系。要在堡垒遗迹练习地图里练这条路线，把 bastion 设为 Housing，spawnpoint 设为 Top，spawnpoint distance 设为 0，关闭地形，其余默认即可。强烈建议先在创造模式跑几遍，记住要破坏的方块与金块位置，不用面对猪灵。路线物品栏包括基础工具、方块、食物、工作台与木头（也建议在快捷栏放一条船和一个水桶）。</p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-3/img-42.webp" alt="居住区路线的推荐物品栏" loading="lazy">
+    <figcaption><a href="https://cdn.metafy.gg/uploads/store/account_attachment/30eafcb3-4d47-45d5-8c62-f47c03d26c4f/attachment/27bca06ae0b9d363882d99b1eb994d51.png" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <div class="video-embed">
+    <iframe src="https://www.youtube.com/embed/Xc-xxiSdi2w?start=0" title="居住区新手路线" loading="lazy" allowfullscreen></iframe>
+  </div>
+  <p><a href="https://www.youtube.com/watch?v=Xc-xxiSdi2w" target="_blank" rel="noopener">在 YouTube 上打开这段视频</a></p>
+
+  <p>中级居住区的路线相似，但风险稍高，能拉到更多猪灵。</p>
+
+  <div class="video-embed">
+    <iframe src="https://www.youtube.com/embed/ghy1xBfKoVw?start=0" title="居住区中级路线" loading="lazy" allowfullscreen></iframe>
+  </div>
+  <p><a href="https://www.youtube.com/watch?v=ghy1xBfKoVw" target="_blank" rel="noopener">在 YouTube 上打开这段视频</a></p>
+
+  <p>顶级居住区的大致路线与思路与中级相同，但执行时可以做更多细节操作。视频描述里还有更详细的说明与更新。</p>
+
+  <div class="video-embed">
+    <iframe src="https://www.youtube.com/embed/2zYrRREsQpQ?start=0" title="居住区顶级路线" loading="lazy" allowfullscreen></iframe>
+  </div>
+  <p><a href="https://www.youtube.com/watch?v=2zYrRREsQpQ" target="_blank" rel="noopener">在 YouTube 上打开这段视频</a></p>
+
+  <h3>熔岩居住区</h3>
+  <p>当熔岩从天花板随机流下时会出现熔岩居住区。由于居住区的结构设计，熔岩会一路流穿整个堡垒遗迹，使其几乎无法使用；不过还有几条备用路线值得学习。视频描述里也有更详细的说明与更新。</p>
+
+  <div class="video-embed">
+    <iframe src="https://www.youtube.com/embed/C-mzDXru10E?start=0" title="熔岩居住区备用路线" loading="lazy" allowfullscreen></iframe>
+  </div>
+  <p><a href="https://www.youtube.com/watch?v=C-mzDXru10E" target="_blank" rel="noopener">在 YouTube 上打开这段视频</a></p>
+
+  <h3>外层居住区</h3>
+  <p>在居住区获取黑曜石的最好方式通常是从外层箱子拿。居住区可能有很多外层箱子，但除非掌握规律，否则很难定位。外层箱子有下层与上层两种。</p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-3/img-43.webp" alt="居住区外层下层箱子的位置（一）" loading="lazy">
+    <figcaption><a href="https://cdn.metafy.gg/uploads/store/account_attachment/e55774e6-08a7-45c1-962e-8793e25c4d71/attachment/86d28b6bed993ec60257d0299ba0de07.png" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-3/img-44.webp" alt="居住区外层下层箱子的位置（二）" loading="lazy">
+    <figcaption><a href="https://cdn.metafy.gg/uploads/store/account_attachment/916d6c8f-ce0d-4d4b-9b83-f305bffdc403/attachment/a114e0bac13468fd6ae582b07371fd72.png" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <p>识别外层箱子最简单的办法是找灯笼：有灯笼就有箱子。但灯笼并不总是很明显，所以学习规律很重要。下层箱子的朝向始终面向灵魂沙，因此只需要记住一种玄武岩图案，看起来像这样（有点像大猩猩或猴子），它后面一定有一个箱子。</p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-3/img-45.webp" alt="居住区外层下层箱子对应的玄武岩图案（形似大猩猩）" loading="lazy">
+    <figcaption><a href="https://cdn.metafy.gg/uploads/store/account_attachment/ec720fb0-69ed-48dc-a91a-8219efbc5bef/attachment/9a8352a1331737b8322b1e8d1eccc72a.png" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <p>接下来是上层箱子。上层箱子更复杂，因为朝向是随机的，需要记住墙的四个面。下面是我会寻找的图案，首先最明显的是玄武岩组成的闪电形状。</p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-3/img-46.webp" alt="居住区外层上层箱子的玄武岩图案：闪电形状" loading="lazy">
+    <figcaption><a href="https://cdn.metafy.gg/uploads/store/account_attachment/b9ba7d79-410c-43ba-b417-829fc643629a/attachment/2f9c81696812527cdbff91b04815cf80.png" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <p>下一个朝向是横放的 T 形。</p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-3/img-47.webp" alt="居住区外层上层箱子的玄武岩图案：横放的 T 形" loading="lazy">
+    <figcaption><a href="https://cdn.metafy.gg/uploads/store/account_attachment/fd225e75-e49a-4ce4-8486-07b466ef213d/attachment/a7c790f4147b573e6863e9727258641b.png" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <p>注意不要和下面这个随机区域的图案搞混。</p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-3/img-48.webp" alt="容易与箱子图案混淆的随机玄武岩区域" loading="lazy">
+    <figcaption><a href="https://cdn.metafy.gg/uploads/store/account_attachment/56a2bccc-15a6-4513-9043-bb86453edd08/attachment/564af642d44f44b546e4892df12c3fee.png" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <p>第三个朝向有这两个空点。</p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-3/img-49.webp" alt="居住区外层上层箱子的玄武岩图案：两个空点" loading="lazy">
+    <figcaption><a href="https://cdn.metafy.gg/uploads/store/account_attachment/baddcfc4-fd80-4ab3-8f32-230b9783a7c8/attachment/1b0ef5dcd6bd5a9a88b66c8eec958ca7.png" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <p>最后一个朝向是寻找这 4 条玄武岩竖线。</p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-3/img-50.webp" alt="居住区外层上层箱子的玄武岩图案：4 条竖线" loading="lazy">
+    <figcaption><a href="https://cdn.metafy.gg/uploads/store/account_attachment/e6978d27-f56a-4d52-8b26-f78f3bcd50ec/attachment/10467d023e20d96795239e84953a1b24.png" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <p>记住，顶层不会生成箱子，箱子只出现在最底层与第二层。</p>
+
+  <h3>备用金块</h3>
+  <p>最后要学习备用金块，以备需要额外的金块。左侧城墙大约一半高处有一个很容易拿的额外金块，左侧城墙底部还有 4 个金块。下面演示获取它们的推荐方式。</p>
+
+  <div class="video-embed">
+    <iframe src="https://www.youtube.com/embed/cnWIEP1KIPI?start=0" title="居住区备用金块路线" loading="lazy" allowfullscreen></iframe>
+  </div>
+  <p><a href="https://www.youtube.com/watch?v=cnWIEP1KIPI" target="_blank" rel="noopener">在 YouTube 上打开这段视频</a></p>
+
+  <h2>结语</h2>
+  <p>如前所述，下界是速通中最重要的部分。指南的下一章会讲最后两种堡垒遗迹（疣猪兽棚与桥），并更深入地讨论下界要塞。速通之前，至少要对每种堡垒遗迹有基础理解，因为在早期阶段，规划堡垒遗迹路线是提高个人最佳成绩最容易的方式。感谢你阅读《终极速通指南》的这一部分！</p>
+
+  <h2>鸣谢</h2>
+  <p>Silverrruns：制作堡垒遗迹部分的视频与文字</p>
+  <p>Doogile：协助制作视频，并参与猪灵仇恨的讨论</p>
+  <p>Edcr：更进阶堡垒遗迹教程的视频描述笔记</p>
+  <p>Marin：深入的饼图教程</p>
+  <p>T_Wagz：开发最初的堡垒遗迹路线，并帮助社区理解这些路线</p>
+  <p>Zolstice：象限示意图</p>
+  <p>Fyroah：发现 manhunt 路线以及多项堡垒遗迹发现</p>
+  <p>K4yfour：多项技术细节，并在早期就相信堡垒遗迹路线</p>
+  <p>以及无数帮助发展出今天这套极其详细、深入的速通玩法体系的速通玩家。由于很多事情已经随时间流失，如果我应该在这里提及什么具体的事情，请通过 Twitter 或 Discord 联系我，我很愿意补充更多应得署名的人。</p>
+
+  <div class="chapter-footer">
+    <span>原文：<a href="https://metafy.gg/guides/view/ultimate-minecraft-speedrun-guide-cIzfjeTmwOm/chapter-3-the-nether-part-1-WmN8KSvRDDz" target="_blank" rel="noopener">Chapter 3: The Nether Part 1</a></span>
+    <span>原文作者：Couriway｜本章堡垒遗迹部分主要由 Silverrruns 制作｜抓取日期：2026-10-30</span>
+    <span>本文为非官方中文翻译。</span>
+  </div>
+
+  <nav class="chapter-nav" aria-label="章节导航">
+    <a href="/mcsr/chapter-2/">← 上一章：第 2 章 重置与主世界</a>
+    <a href="/mcsr/">返回目录</a>
+    <a href="/mcsr/chapter-4/">下一章：第 4 章 下界（第二部分） →</a>
+  </nav>
+</main>
+
+<footer class="site-footer">
+  <span>© 2026 FEITENG</span>
+  <nav>
+    <a href="https://github.com/FEITENG-0828/feiteng-0828.github.io" target="_blank" rel="noopener">GitHub 仓库</a>
+    <a href="https://github.com/FEITENG-0828" target="_blank" rel="noopener">GitHub 主页</a>
+  </nav>
+</footer>
+
+</body>
+</html>

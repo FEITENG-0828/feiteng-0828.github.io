@@ -1,0 +1,815 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第 1 章 环境准备与 Minecraft 速通入门 · MCSR 指南 · FEITENG</title>
+<link rel="icon" href="/assets/site/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site/site.css">
+</head>
+<body class="theme-grass">
+
+<header class="page-top">
+  <a class="back-link" href="/mcsr/">← 返回指南目录</a>
+</header>
+
+<main class="article">
+  <h1 class="article-title">第 1 章：环境准备与 Minecraft 速通入门</h1>
+  <p class="article-en-title">Chapter 1: Setup &amp; Introduction to Minecraft Speedrunning</p>
+
+  <p>本章内容主要由 draconix 撰写与制作。draconix 是一位顶级速通玩家、排行榜审核员，也是 Minecraft speedrun.com 页面的超级管理员。没有 draconix 的帮助，本指南不可能完成。<strong>请先观看下面的视频，开始你的速通之旅。</strong></p>
+
+  <div class="video-embed">
+    <iframe src="https://www.youtube.com/embed/l-q-_4R8_6M?start=0" title="第 1 章起始视频" loading="lazy" allowfullscreen></iframe>
+  </div>
+  <p><a href="https://www.youtube.com/watch?v=l-q-_4R8_6M" target="_blank" rel="noopener">在 YouTube 上打开这段视频</a></p>
+
+  <h2>视频中提到的全部链接</h2>
+  <ul>
+    <li><strong>Prism Launcher：</strong><a href="https://prismlauncher.org/" target="_blank" rel="noopener">https://prismlauncher.org/</a></li>
+    <li><strong>MCSR 模组列表：</strong><a href="https://mods.tildejustin.dev" target="_blank" rel="noopener">https://mods.tildejustin.dev</a></li>
+    <li><strong>SeedQueue 设置网站：</strong><a href="http://maskers.xyz/sq-settings" target="_blank" rel="noopener">http://maskers.xyz/sq-settings</a></li>
+    <li><strong>SeedQueue 维基：</strong><a href="https://github.com/contariaa/seedqueue/wiki/" target="_blank" rel="noopener">https://github.com/contariaa/seedqueue/wiki/</a></li>
+    <li><strong>MCSR 练习地图：</strong><a href="https://github.com/Dibedy/The-MCSR-Practice-Map/releases/latest" target="_blank" rel="noopener">https://github.com/Dibedy/The-MCSR-Practice-Map/releases/latest</a></li>
+    <li><strong>MiniPracticeKit：</strong><a href="https://github.com/Knawk/mc-MiniPracticeKit/raw/master/hotbar.nbt" target="_blank" rel="noopener">https://github.com/Knawk/mc-MiniPracticeKit/raw/master/hotbar.nbt</a></li>
+    <li><strong>Ninjabrain Bot：</strong><a href="https://github.com/Ninjabrain1/Ninjabrain-Bot/releases/latest" target="_blank" rel="noopener">https://github.com/Ninjabrain1/Ninjabrain-Bot/releases/latest</a></li>
+    <li><strong>Toolscreen：</strong><a href="https://github.com/jojoe77777/Toolscreen/releases/latest" target="_blank" rel="noopener">https://github.com/jojoe77777/Toolscreen/releases/latest</a></li>
+    <li><strong>Toolscreen 的更多信息：</strong><a href="https://github.com/jojoe77777/Toolscreen" target="_blank" rel="noopener">https://github.com/jojoe77777/Toolscreen</a></li>
+    <li><strong>处理眼抖（eye wiggle）：</strong><a href="https://frontcage.com/t/what-to-do-about-eye-wiggle/14" target="_blank" rel="noopener">https://frontcage.com/t/what-to-do-about-eye-wiggle/14</a></li>
+    <li><strong>Jarfix：</strong><a href="https://github.com/qMaxXen/Jarfix/releases/latest" target="_blank" rel="noopener">https://github.com/qMaxXen/Jarfix/releases/latest</a></li>
+    <li><strong>速通提交指南：</strong></li>
+  </ul>
+
+  <div class="video-embed">
+    <iframe src="https://www.youtube.com/embed/z2n2fCV1GY0?start=0" title="speedrun.com 提交指南" loading="lazy" allowfullscreen></iframe>
+  </div>
+  <p><a href="https://youtu.be/z2n2fCV1GY0" target="_blank" rel="noopener">在 YouTube 上打开这段视频</a></p>
+
+  <ul>
+    <li><strong>OBS Studio：</strong><a href="https://obsproject.com/" target="_blank" rel="noopener">https://obsproject.com/</a></li>
+    <li><strong>Minecraft Java Speedrunning Discord 服务器（Javacord）：</strong><a href="https://discord.com/invite/jmdFn3C" target="_blank" rel="noopener">https://discord.com/invite/jmdFn3C</a></li>
+  </ul>
+
+  <p><strong>下面的文字是上述视频的详细说明，强烈建议先观看视频。</strong></p>
+
+  <p>本章会说明如何以最适合速通的方式配置 Minecraft，包括练习地图、工具，以及让你的电脑发挥最佳性能的设置建议。这些步骤并非必需，但<em>强烈推荐</em>照做，目标是给你尽可能好的游戏体验，并让你走上正确路径，逐渐变强。</p>
+
+  <p><strong>如果本指南有任何部分让你困惑或无法生效，请查看页面底部的常见问题，或者在 Minecraft Java Speedrunning Discord 服务器的 #public-help 频道求助：</strong><a href="https://discord.com/invite/jmdFn3C" target="_blank" rel="noopener">https://discord.com/invite/jmdFn3C</a>。</p>
+
+  <p>操作说明以 <strong>Windows</strong> 为主。</p>
+
+  <p>Linux 用户基本可以照做，Linux 特有的差异见这份指南：<a href="https://its-saanvi.github.io/linux-mcsr" target="_blank" rel="noopener">https://its-saanvi.github.io/linux-mcsr</a>。</p>
+
+  <p>macOS 用户请观看下面的指南：</p>
+
+  <div class="video-embed">
+    <iframe src="https://www.youtube.com/embed/sRSR55A7VCE?start=0" title="macOS 设置指南" loading="lazy" allowfullscreen></iframe>
+  </div>
+  <p><a href="https://www.youtube.com/watch?v=sRSR55A7VCE" target="_blank" rel="noopener">在 YouTube 上打开这段视频</a></p>
+
+  <h2>版本与类别</h2>
+  <p>我们将配置 Minecraft <strong>1.16.1</strong>。这一版本通常是 Any% Random Seed Glitchless（RSG）里最快、最容易上手的版本，因此竞争也最激烈。主要原因是与更新的版本相比，猪灵以物易物得到末影珍珠的概率高得多，而且这个版本没有猪灵蛮兵。也正因如此，MCSR Ranked 模组使用的版本同样是 1.16.1。</p>
+
+  <h2>我们需要什么？</h2>
+  <p>运行 Minecraft Java 版需要两样东西：</p>
+  <ul>
+    <li>Java</li>
+    <li>一个 Minecraft 启动器</li>
+  </ul>
+  <p>这两样东西都有很多版本，你的选择会直接影响游戏性能，也会影响之后提升性能的难易程度。</p>
+  <p>我们还会安装 Fabric Loader，用来加载一些获得许可的模组，以获得更好的性能与速通体验。</p>
+  <p>练习方面，我们会安装一张练习地图和一件工具，并说明用法；速通本身要用到的一些允许使用的工具也会介绍。</p>
+
+  <h2>运行游戏</h2>
+  <p>从 minecraft.net 下载的官方（“原版”）启动器上手很简单，但升级到更快的 Java 版本并不方便，也缺少其他启动器的许多便利功能，因此不推荐用于速通。</p>
+  <p>以下启动器已被确认可用于 speedrun.com 排行榜，并且可以通过审核：</p>
+  <ul>
+    <li>官方 Minecraft 启动器</li>
+    <li>MultiMC</li>
+    <li>Prism Launcher</li>
+    <li>Modrinth App</li>
+    <li>ATLauncher</li>
+    <li>MCSR Launcher</li>
+  </ul>
+  <p>其中推荐 <strong>Prism Launcher</strong>：它既容易上手，功能又很齐全，对各类硬件与软件（包括 Linux 系统与较新的 Mac）的兼容性都很好。如果你已经在用上面其他启动器，那也没问题，不过本指南只介绍 Prism（Prism 是 MultiMC 的分支，两者非常相似）。</p>
+
+  <p><strong>Prism 的下载地址是：</strong><a href="https://prismlauncher.org/" target="_blank" rel="noopener">https://prismlauncher.org/</a>。下载安装程序并运行，安装完成后打开 Prism，按简单的设置步骤操作，直到出现下面的界面。</p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-1/img-01.webp" alt="Prism Launcher 首次启动的欢迎窗口，提示点击 Add Instance 创建实例" loading="lazy">
+    <figcaption><a href="https://lh7-rt.googleusercontent.com/docsz/AD_4nXcwMKCEWQpHKYWudzSQ_g0i7ECFje7qVyJSLwerg1Gy2VZj2qBr5hRgDswK5GHJeXGyN11aGoAPOEE5C-sSWBA1r3EZ3i3CdD1x_lsMGUH9O-RuITcPFSvcXX_029Uv7g_ybAiBFg?key=m_IQLrK6H5ifnXYp1GiRkg" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <p>接着<strong>打开 MCSR 模组列表网站</strong>：<a href="https://mods.tildejustin.dev" target="_blank" rel="noopener">https://mods.tildejustin.dev</a>。如果你使用 macOS，请勾选 macOS 选项框，然后点击 <strong>Select recommended</strong>。</p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-1/img-02.webp" alt="MCSR Mods List 页面，显示 Select recommended 与 macOS 勾选项" loading="lazy">
+    <figcaption><a href="https://cdn.metafy.gg/uploads/store/account_attachment/4b21d3ef-3f57-4835-87bc-a5690653fb5b/attachment/b3df1be3bc23c3e41893fca548ccbafe.png" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <p>如果你打算游玩 MCSR Ranked，可以向下滚动并选中它。<strong>请注意，安装 MCSR Ranked 后进行的速通不会被 speedrun.com 排行榜接受。</strong>同时准备 speedrun.com 排行榜与 MCSR Ranked 的做法会在本指南后面说明。</p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-1/img-03.webp" alt="MCSR Mods List 的 Other Mods 区域，显示 MCSR Ranked 选项" loading="lazy">
+    <figcaption><a href="https://cdn.metafy.gg/uploads/store/account_attachment/70923111-e7e1-4780-b3d1-e3f75aa4556f/attachment/2e030ef22377a022f49a81ff808bf305.png" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <p>然后滚回顶部，点击 <strong>Download modpack</strong>。浏览器会提示下载一个文件，下载完成后把这个文件拖进 Prism Launcher，在弹出的对话框里点击 OK。</p>
+
+  <p>速通允许的模组会定期更新。如果你以后想更新模组，回到 MCSR Mods List 页面下载新的整合包文件，然后在 Prism 里右键你的实例，选择 Edit。</p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-1/img-04.webp" alt="Prism 实例右键菜单，显示 Edit 选项" loading="lazy">
+    <figcaption><a href="https://cdn.metafy.gg/uploads/store/account_attachment/7610c3b1-37a6-4591-abbd-df6f3a45a334/attachment/49addfafb20e4e33dc95d2b0bba328e1.png" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <p>在新窗口里打开“Modrinth”，点击“Update From File”，然后选择刚生成的整合包文件。</p>
+
+  <h3>更新 Java</h3>
+  <p>运行游戏前，我们会让它使用更新版本的 Java，以提升性能，并兼容部分模组功能。右键 Prism 里的实例，选择 <strong>Edit</strong>。</p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-1/img-04.webp" alt="Prism 实例右键菜单，显示 Edit 选项" loading="lazy">
+    <figcaption><a href="https://cdn.metafy.gg/uploads/store/account_attachment/13f52763-44e9-415d-88c5-9b4ea6c4c273/attachment/1ae24b5935cb647502306e3ae54c827b.png" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <p>然后点击“Settings”，进入“Java”。在这里<strong>勾选“Skip Java compatibility checks”</strong>，并<strong>取消勾选“Autodetect Java version”</strong>。</p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-1/img-06.webp" alt="Prism 的 Java 设置页面，包含 Skip Java compatibility checks 与 Autodetect Java version 选项" loading="lazy">
+    <figcaption><a href="https://cdn.metafy.gg/uploads/store/account_attachment/cd786141-2048-41ac-ba63-2453eca48911/attachment/b03f4a0381b983d0072cd8e4bed45049.png" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <p>接着点击 <strong>Detect</strong>。在新窗口里，选择列表中任意一个版本号在 <strong>17 到 22</strong> 之间的 Java。</p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-1/img-07.webp" alt="Prism 的 Java 版本选择窗口，列出多个 Java 运行时" loading="lazy">
+    <figcaption><a href="https://cdn.metafy.gg/uploads/store/account_attachment/98c221c3-6f1e-4c0f-8be3-b0fe3cae5f4e/attachment/fea27e657145c7fd47992f29c748acc2.png" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <p>如果列表里没有合适的版本，关闭这个窗口，然后选择 <strong>Open Java Downloader</strong>。在新窗口中取消勾选“Recommended”，在“Major Version”一栏选择“Java 21”，在右侧列表里选择最新版本，然后点击“Download”。</p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-1/img-08.webp" alt="Prism 的 Open Java Downloader 窗口，Major Version 选择 Java 21" loading="lazy">
+    <figcaption><a href="https://cdn.metafy.gg/uploads/store/account_attachment/e982fc6e-b45c-43a8-9afb-24982cd5d782/attachment/5b18fb094778cd01bfb879564cebcdca.png" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <p>然后，再在“Detect”列表里查看刚下载的 Java 版本。</p>
+
+  <p>选好合适的 Java 版本后关闭设置窗口，然后双击实例启动游戏。</p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-1/img-09.webp" alt="Prism 实例界面，显示实例已配置完成" loading="lazy">
+    <figcaption><a href="https://cdn.metafy.gg/uploads/store/account_attachment/5405f49e-1564-4c50-a5dc-c3333f6692f1/attachment/0f544a09364617b3c3afc2db04757300.png" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <p>如果你选择了安装 MCSR Ranked，可能会被提示更新 Ranked 模组；进入 Ranked 菜单后，点击“Back to main menu”即可。</p>
+
+  <h2>设置</h2>
+  <p>通过 Prism 启动 Minecraft 后，你应该能在选项菜单里看到书与笔按钮。</p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-1/img-10.webp" alt="Minecraft 选项菜单中的书与笔按钮，用于打开模组设置" loading="lazy">
+    <figcaption><a href="https://lh7-rt.googleusercontent.com/docsz/AD_4nXdh2wYlYTiGACowhJ6ujBVbCpR4IqIQmet8OJm1_dVmc9gY4Na2Zmxd4tI9fEF11h1zGQ_4MhW42e1A4V9DQuPCCDxa6oDP-0gsWFGmU_UCNFA631Kaebwf9ywKU51hM8X5wuBgBw?key=m_IQLrK6H5ifnXYp1GiRkg" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <p>在这里可以修改部分模组的选项。所有模组里，你必须弄懂的是 StandardSettings。</p>
+
+  <h3>StandardSettings</h3>
+  <p>每次新建世界并开始速通时，StandardSettings 都会把游戏内设置恢复成它这里保存的值。这样每次速通的起点都一致，也省去每局开始前检查设置的时间。想修改设置的默认值时，就在 StandardSettings 里修改。</p>
+  <p>如果你不喜欢这个行为，可以用右侧按钮关闭个别设置，避免它们在新世界时被重置；也可以点击顶部的“Use StandardSettings”按钮完全关闭它。</p>
+  <p>如果找不到某项设置，按 <strong>Ctrl+F</strong> 搜索。</p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-1/img-11.webp" alt="StandardSettings 设置列表，可搜索并修改每局开始时恢复的设置" loading="lazy">
+    <figcaption><a href="https://lh7-rt.googleusercontent.com/docsz/AD_4nXcvXJphDMZWzpt9rwfP5qu10WWA42jZdn1KNnsDXErWypcFWwNsmeC4csgn7XicfOqCdgZ5WqGWC8d-ij3auM2ZaFjYf6PzpwE64uFkg-EF_rueGWJNooIU8anLKh1GxxFmI614?key=m_IQLrK6H5ifnXYp1GiRkg" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <p>滚动到底部，StandardSettings 还提供一些额外设置，可以按需启用与配置。其中一项应该打开的是 <strong>F3 Pause On World Load</strong>，这会显著提高重置时查看种子的清晰度。</p>
+  <p>需要重点留意的设置包括控制选项（快捷键、鼠标灵敏度、关闭自动跳跃）、音频设置（包括打开字幕），以及视频设置（把最大帧率调到 Unlimited、关闭垂直同步、亮度调到 500%、实体渲染距离调到 500%）。<strong>如果你关闭了 StandardSettings，请记得像平时一样在 Minecraft 选项里修改这些内容。</strong></p>
+
+  <h2>快捷键</h2>
+  <p>速通中快捷键的使用非常重要。取决于你打算多认真地速通，值得围绕操作方式做一些调整。</p>
+  <p>快捷键属于个人偏好，但至少建议把九格快捷栏都绑定到伸手可及的按键上，常见选择有 Z、X、C、V、F、R。除此之外，重置与宏还会用到大量你需要了解的快捷键。这些按键仍然要方便够到，不过多数玩家会把它们放得稍远一些，避免速通途中误触，常见选择有 G、B、T、Y、H。</p>
+  <p>最后要留意鼠标侧键。副手与 F3 适合绑定到鼠标侧键，因为另一只手通常还要按其他组合键。游戏内选项无法重新绑定 F3，我们后面会用外部工具处理。</p>
+
+  <h3>SeedQueue</h3>
+  <p>如果你不玩 MCSR Ranked，就应该了解 SeedQueue 模组。SeedQueue 会同时生成多个世界，并在重置时显示一整面种子墙供你挑选。当你开始认真对待游戏、希望把时间只花在更快的种子上时，非常推荐配置这个模组；否则可以跳到下面的“重置”部分。</p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-1/img-12.webp" alt="SeedQueue 同时生成多个世界时排列出的种子墙" loading="lazy">
+    <figcaption><a href="https://cdn.metafy.gg/uploads/store/account_attachment/d72746da-6fdb-41c2-8c12-a7e8019d6044/attachment/bf92ea12edb8515159c0f214a29d8d11.png" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <p>为了获得最好的 SeedQueue 体验，我们会针对你的电脑找一组基准推荐设置。打开 Prism，右键实例，点击“Edit”，然后点击“Copy”。如果点击“Edit”后没有看到日志，说明游戏没有打开；先通过 Prism 启动游戏再回来查看。</p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-1/img-13.webp" alt="Prism 实例编辑窗口中的日志复制入口" loading="lazy">
+    <figcaption><a href="https://lh7-rt.googleusercontent.com/docsz/AD_4nXfoV0IFSqW5qXVd9WdEBFfW1P5skVLdHuU1g3jisxzer0tRwANqanTTLYIOAO28OJR5UNuSoMgPHpK_ETnstEtsObcdH9wK9Su5mGPb2QJoijbefLux7aFOgP4isj5_O2BE-jA8xw?key=m_IQLrK6H5ifnXYp1GiRkg" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <p>然后<strong>访问这个网页</strong>：<a href="http://maskers.xyz/sq-settings" target="_blank" rel="noopener">http://maskers.xyz/sq-settings</a>。把日志粘贴到输入框里，点击“Recommend settings”，就会得到类似下面展示的信息。</p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-1/img-14.webp" alt="SeedQueue 设置推荐网页，显示推荐参数与 Java 参数" loading="lazy">
+    <figcaption><a href="https://lh7-rt.googleusercontent.com/docsz/AD_4nXe1YU2BRHp944Xsp4yDt0ne39VSWyiDJCpupa4R0iWdxqc7Gf84WJFuq3rCMIKTKoqZteOCrQcFSpGjYwfRCRvR2SSPbWapDJAFhxdpMMfr50rXhJKyquxt0Y-l4_spo6YROuj85Q?key=m_IQLrK6H5ifnXYp1GiRkg" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <p>回到 Minecraft，在书与笔菜单里打开“SeedQueue”，把最前面的三个数值改成网页给出的值。上面例子对应的 SeedQueue 设置如下：其余选项左侧标签悬停时会显示说明；下面列几个建议修改的选项及原因（学完 SeedQueue 的用法后，这些说明会更好理解）：</p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-1/img-15.webp" alt="SeedQueue 的设置界面，前三个数值需要与网页推荐一致" loading="lazy">
+    <figcaption><a href="https://lh7-rt.googleusercontent.com/docsz/AD_4nXcQxUQXhxLTjVizNvH5sDECUSeZKr8q9vl-j9ufiQ06QWTqBY85bbi5LIlXFgbbCzGqXSENEaO-GwLUDWYRYCy7fzRYfvwelaKSrx4Nb6Lpk5prCQjDR2sO6OlHWvwSJhVB6yWsug?key=m_IQLrK6H5ifnXYp1GiRkg" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <ul>
+    <li>“Max World Generation %”应设为 15%。</li>
+    <li>这样种子生成超过 15% 后就会暂停，除非你锁定该种子，于是电脑只会继续加载你想要的种子。</li>
+    <li>“Resume On Filled Queue”应设为 ON。</li>
+    <li>这会绕过“Max World Generation %”的限制：当队列里所有种子都生成到 15%、已锁定的种子也加载完毕后，SeedQueue 会继续加载剩余种子，这样即使你并没有在主动重置（例如正在玩某个种子或休息），好的种子也可能已经准备好。</li>
+    <li>“Use Wall Screen”应设为 ON。</li>
+    <li>这会启用前面展示的种子网格墙。</li>
+    <li>“Bypass Wall Screen”应设为 ON。</li>
+    <li>玩完一个种子要回到种子墙时，SeedQueue 会检查之前锁定过的其他实例，并改为把你送到那些种子，通常效率更高。</li>
+  </ul>
+
+  <p>然后回到 Prism，右键实例，选择“Edit”，再选择左侧的 Settings。勾选“Memory”，把“Maximum memory allocation”改成网页给出的值。上面例子中是 <strong>9500 MB</strong>。</p>
+
+  <p>最后，在网页上复制“Java arguments:”下面那段文字。回到 Prism 的设置窗口，勾选“Java arguments”，把文字粘贴到下方输入框。</p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-1/img-16.webp" alt="Prism 实例设置中的内存与 Java 参数输入区域" loading="lazy">
+    <figcaption><a href="https://lh7-rt.googleusercontent.com/docsz/AD_4nXfEagXfPs5vTMnFY6LLFA1LzwMeYKqb2brCDvGkgwM03UQ06HittSwpfBsILmHoPaXvuax5_Qp6Ed4GXPNcCIzs17HkXwVWoUVATWVXZL1Wi1qy5KCIWwkhlV1su3M5rFCenrjxHw?key=m_IQLrK6H5ifnXYp1GiRkg" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <p>然后关闭并重新打开游戏，让这些改动生效。</p>
+
+  <p>为了进一步优化性能，网站还可能给出一些性能提示与建议，你可以自行参考。例如：</p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-1/img-17.webp" alt="SeedQueue 设置推荐网页中的额外性能建议" loading="lazy">
+    <figcaption><a href="https://lh7-rt.googleusercontent.com/docsz/AD_4nXfBN6WufjdMd3zX3yl5dLW2jvhwjyb126sUK7blyK8H6iQyNUGdf0bltnKXH-8oEDYsCwPlKl3uKCutqew9sGv9ccFYCqLISLyuzHG6jWRjReOK1HNG6gDnNwhVjl4_7Qr15UAt1w?key=m_IQLrK6H5ifnXYp1GiRkg" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <p>你也可以阅读这份优化指南：<a href="https://gist.github.com/maskersss/5847d594fc6ce4feb66fbd2d3fda281d" target="_blank" rel="noopener">https://gist.github.com/maskersss/5847d594fc6ce4feb66fbd2d3fda281d</a>。</p>
+
+  <h2>重置</h2>
+  <p>在主菜单上你可能注意到一个带金色靴子的按钮，点击它就会开始一次速通。世界加载后，你应该能在角落看到计时器。</p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-1/img-18.webp" alt="速通界面角落显示的 RTA 与 IGT 计时器" loading="lazy">
+    <figcaption><a href="https://lh7-rt.googleusercontent.com/docsz/AD_4nXe4vzdOWlpURyAQEQ9Y6NN7i0kSHBhgZnRoXZKgK0AB8QsFTAh3QdkA-Inyb4RwL1XlQO_vIDqmW5fcM0Lf2AkCBfrSCmK0FrJXuKzn4QgZszshm0ZSoYHNRlW9VTUZ6E0fiT6g5g?key=m_IQLrK6H5ifnXYp1GiRkg" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <p>RTA 是 Real Time Attack 的缩写，指从开始到结束的真实时间；IGT 是 In Game Time 的缩写，指排除加载画面与暂停后的游戏内时间。speedrun.com 排行榜按最快的 IGT 排序，所以玩家不会因为电脑较慢而吃亏。</p>
+
+  <p>要重置当前种子，按键盘上的 F6。如果你之前在 SeedQueue 里启用了“Use Wall Screen”，按下后会进入种子墙。</p>
+
+  <p>在种子墙上，把鼠标悬停到一个种子上，按“L”锁定它；然后按“T”重置其他所有种子。你会看到被锁定的种子继续加载。重置流程就是锁定有希望的种子、重置其余种子。被锁定的种子加载也会更快。准备玩某个种子时，等它加载完，悬停上去按“R”。</p>
+
+  <p>如果想修改种子墙上的快捷键，回到 SeedQueue 设置，进入 Keybindings。</p>
+
+  <p>如果想修改 F6 重置当前种子的功能，进入 StandardSettings（若关闭了 StandardSettings，则进入普通控制选项），搜索“Create New World”。</p>
+
+  <p>想进一步了解 SeedQueue 与自定义方式，请查看 SeedQueue 维基：<a href="https://github.com/contariaa/seedqueue/wiki" target="_blank" rel="noopener">https://github.com/contariaa/seedqueue/wiki</a>。</p>
+
+  <p>重置是一项非常重要的技能，随着目标时间提高，它的重要性会指数级上升；本指南的主世界部分会讲更多。不过最重要的是先享受游戏，因为过度重置、把自己逼得太累，不只影响操作，还可能让你彻底对速通失去兴趣。</p>
+
+  <h2>练习</h2>
+  <p>游戏内配置完成后，就可以开始学习速通路线的入门内容。目前的速通路线大致是：</p>
+  <ul>
+    <li>带着铁镐与水桶进入下界</li>
+    <li>找到并规划堡垒遗迹的路线，获取末影珍珠、线、黑曜石与防火效果</li>
+    <li>找到下界要塞，击杀烈焰人获得烈焰棒，用来制作末影之眼</li>
+    <li>离开下界，测量末影之眼以寻找要塞</li>
+    <li>再次进入下界，建造通往要塞的传送门，找到末地传送门并进入末地</li>
+    <li>用爆炸物快速击败末影龙</li>
+  </ul>
+  <p>入门最好的方式是使用练习地图与工具。</p>
+
+  <h3>练习地图</h3>
+  <p>首先<strong>下载 MCSR 练习地图</strong>：<a href="https://github.com/Dibedy/The-MCSR-Practice-Map/releases/latest" target="_blank" rel="noopener">https://github.com/Dibedy/The-MCSR-Practice-Map/releases/latest</a>。点击 .zip 链接：</p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-1/img-19.webp" alt="MCSR 练习地图的 GitHub Releases 页面，显示 .zip 资源下载链接" loading="lazy">
+    <figcaption><a href="https://lh7-rt.googleusercontent.com/docsz/AD_4nXcH5RqC8Tubjx3TxGmwvRdHIKQ7e5tC9AHTqP07mpnuYeuGlx6Ea1LUQKJ-usy5uSV7Hn-fi4TeLCRMsxcxB1fuuQa5ZhuGHSpoT5oAtiyn-dmzj35Wg5r-QTDxf8IXxVJLmmy3mQ?key=m_IQLrK6H5ifnXYp1GiRkg" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <p>下载完成后打开 Prism，右键实例选择“Edit”。在新窗口里进入“Worlds”，把下载的 .zip 文件拖进这个窗口。等待安装完成，列表里出现地图后就可以继续。</p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-1/img-20.webp" alt="Prism 实例编辑窗口的 Worlds 页面，显示导入后的 MCSR 练习地图" loading="lazy">
+    <figcaption><a href="https://cdn.metafy.gg/uploads/store/account_attachment/cdda3b45-c3dc-4c59-87dd-d099fda268da/attachment/64f526865aaed7b92eb8a3dfa0a550d2.png" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <p>回到 Minecraft，在单人世界列表中搜索“MCSR”。</p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-1/img-21.webp" alt="Minecraft 单人世界选择界面，列表中显示 MCSR 练习地图" loading="lazy">
+    <figcaption><a href="https://lh7-rt.googleusercontent.com/docsz/AD_4nXeA55i_DgYrBf6TPhDHKuQlDx_Is2LB7FpHLNQS4565zU0-AkqSgK-mS1-mCALypeCjPkok1coh1Yl-phDQeXMxFw-tWkmJpyLRQ0tKnINkE1oIcMNV1zm5xCTLBSuYZm4-AQMaJA?key=m_IQLrK6H5ifnXYp1GiRkg" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <p>练习地图里有很多适合入门与练习的训练项目。刚开始最该练的是用床击杀末影龙（一循环）、基础的下界传送门搭建，以及堡垒遗迹的路线规划；这些内容会在本指南后面讲到。</p>
+
+  <h3>MiniPracticeKit</h3>
+  <p>练习地图之外，速通玩家还需要在接近完整速通的环境里训练。有些内容不适合用练习地图教学，例如完整的末地阶段（也就是收集完末影珍珠与烈焰棒之后的流程）。多数速通玩家使用的工具叫 <strong>MiniPracticeKit</strong>（简称 MPK）：它是一份保存好的快捷栏，可以高效练习几乎任意一段流程。</p>
+  <p><strong>在这里下载 MPK：</strong><a href="https://github.com/Knawk/mc-MiniPracticeKit/raw/master/hotbar.nbt" target="_blank" rel="noopener">https://github.com/Knawk/mc-MiniPracticeKit/raw/master/hotbar.nbt</a>。把它加入游戏前，先<strong>确认游戏已经关闭</strong>。然后打开游戏目录（在 Prism 里右键实例，选择“Folder”，再打开“minecraft”文件夹），把下载的文件移进去。如果提示替换已有的快捷栏文件，请确认替换。<strong>它的文件名必须正好是“hotbar”或“hotbar.nbt”，下载后不要改名。</strong></p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-1/img-22.webp" alt="游戏目录中的 hotbar.nbt 与 ToolScreen 等文件" loading="lazy">
+    <figcaption><a href="https://lh7-rt.googleusercontent.com/docsz/AD_4nXccQ_pDCQiHPYdPARdJzT-U4SlHoFne7B7gC3RAK82dymAfK0jquSf_KM-jA6aBOlmfAwSjXdfG-geat9KkkXQvJD_veA3VG2LhesR0Q-o_Wwn-QWD1-X-LecSnmXVi80fgMxHL?key=m_IQLrK6H5ifnXYp1GiRkg" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <p>重新启动游戏，用创造模式新建一个世界。然后到控制选项里找到“Load Hotbar Activator”快捷键（默认是 X）。要加载 MPK，<strong>按住 Load Hotbar Activator 键，再按快捷栏第 1 格的快捷键。</strong>你应该能看到下面的快捷栏；如果没有，关闭游戏并按上面的方法确认 hotbar.nbt 放在正确位置。注意按下“Save Hotbar Activator”快捷键可能用空快捷栏覆盖它，所以最好把这个按键绑到不容易误按的位置。</p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-1/img-23.webp" alt="MPK 快捷栏中的物品与命令方块，用于选择练习阶段" loading="lazy">
+    <figcaption><a href="https://lh7-rt.googleusercontent.com/docsz/AD_4nXeT3NoQadt08P1QQnEFV6tzwvXO54OUCfJZy3gy3DlHqER4Ex_etDLo0gbbncem2y9wWhTL5nsa9k2RNtcmievQAuSxj1h46LE3cUC5_csGacqUOwOP-Q3ViyzENQA7WJfHAxx3cA?key=m_IQLrK6H5ifnXYp1GiRkg" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <p>默认会提供几段练习流程可选，例如“Nether Exit”阶段，也叫<em>末地阶段</em>。要练习末地阶段，<strong>丢出</strong>（不要放置）名为“Nether Exit”的木桶，然后<strong>放置</strong>快捷栏第 9 格的命令方块。完成后你应该会获得一些物品，并被传送到离出生点很远的地方。</p>
+
+  <p>要自定义 MPK，包括获得的物品或想练习的阶段，<strong>请查看 MPK 的 GitHub：</strong><a href="https://github.com/Knawk/mc-MiniPracticeKit?tab=readme-ov-file#how-to-customize-mpk-behavior" target="_blank" rel="noopener">https://github.com/Knawk/mc-MiniPracticeKit?tab=readme-ov-file#how-to-customize-mpk-behavior</a>，以及这个 <strong>MPK 编辑工具：</strong><a href="https://repeater64.github.io/AdvancedMpkEditor/" target="_blank" rel="noopener">https://repeater64.github.io/AdvancedMpkEditor/</a>。</p>
+
+  <p>速通玩家带着末影珍珠与烈焰棒离开下界后，通常先扔一颗末影之眼，并用一种叫<em>像素完美测眼</em>（也叫船眼（Boat Eye））的方法精确测量，从而得到要塞的准确位置。</p>
+
+  <h3>像素完美测眼</h3>
+  <p>本节内容基本上只适用于 Windows。如果你不在 Windows 上，也还没有跟着其他系统指南操作，请从下面选择对应指南：</p>
+  <ul>
+    <li>macOS：<a href="https://youtu.be/Mj42HbnPUZ4" target="_blank" rel="noopener">https://youtu.be/Mj42HbnPUZ4</a></li>
+    <li>Linux（X11）：<a href="https://its-saanvi.github.io/linux-mcsr/minecraft/x11/boat-eye.html" target="_blank" rel="noopener">https://its-saanvi.github.io/linux-mcsr/minecraft/x11/boat-eye.html</a></li>
+    <li>Linux（Wayland）：<a href="https://its-saanvi.github.io/linux-mcsr/minecraft/wayland/boat-eye.html" target="_blank" rel="noopener">https://its-saanvi.github.io/linux-mcsr/minecraft/wayland/boat-eye.html</a></li>
+  </ul>
+  <p>为此需要安装两个外部工具并修改它们的设置。第一个是 Ninjabrain Bot，一个允许用于速通的计算工具；第二个是 Toolscreen，功能多到无法在这里一一列举，我们用它放大末影之眼并降低灵敏度，以便更精确地测量。</p>
+  <p>开始下载前，先进入一个游戏世界，确认鼠标灵敏度完全符合你的习惯（可以在 Options &gt; Controls &gt; Mouse Settings... 里修改）。确认合适后<strong>关闭游戏。</strong></p>
+  <p><strong>下载 Ninjabrain Bot：</strong><a href="https://github.com/Ninjabrain1/Ninjabrain-Bot/releases/latest" target="_blank" rel="noopener">https://github.com/Ninjabrain1/Ninjabrain-Bot/releases/latest</a>。向下滚动，点击 .jar 链接下载。注意它虽然是 .jar 文件，但属于工具，不是模组，不要把它放进 mods 文件夹。下载完成后双击运行。如果双击后没有出现下图所示的 Ninjabrain Bot 窗口，下载并运行 Jarfix 之后再试：<a href="https://github.com/qMaxXen/Jarfix/releases/latest" target="_blank" rel="noopener">https://github.com/qMaxXen/Jarfix/releases/latest</a>。</p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-1/img-24.webp" alt="Ninjabrain Bot 窗口，初始状态显示 Waiting for F3+C" loading="lazy">
+    <figcaption><a href="https://cdn.metafy.gg/uploads/store/account_attachment/e9d050ce-d00a-47b3-8dc9-3fca20082456/attachment/a561f705899c5a3c9c686a787124c5af.png" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <p>接着<strong>下载 Toolscreen：</strong><a href="https://github.com/jojoe77777/Toolscreen/releases/latest" target="_blank" rel="noopener">https://github.com/jojoe77777/Toolscreen/releases/latest</a>。同样向下滚动并点击 .jar 链接。</p>
+
+  <p><strong>如果浏览器因为“可能是恶意软件”而拦截下载，</strong>那是误报，速通社区成千上万的成员都能证明它安全。看看是否有继续下载的选项，换一个浏览器，或暂时关闭电脑上的杀毒软件。如果这些操作让你不放心，我建议改为按这段视频（已定位到时间点）学习不用 Toolscreen 的普通测量方法：<a href="https://youtu.be/RSLv7FfQZKY?t=704" target="_blank" rel="noopener">https://youtu.be/RSLv7FfQZKY?t=704</a>。不用 Toolscreen 也能做像素完美测眼，但配置复杂得多，我不推荐；真想尝试可以用这段视频：<a href="https://youtu.be/l1Z2t9e6Qko" target="_blank" rel="noopener">https://youtu.be/l1Z2t9e6Qko</a>。</p>
+  <p>如果你成功下载了 Toolscreen，我们继续。在 Prism 里右键实例，选择“Folder”，把 Toolscreen 的 .jar 文件移进这个文件夹。再强调一次，Toolscreen 不是模组，不应放进任何 mods 文件夹。</p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-1/img-25.webp" alt="游戏目录中的 ToolScreen 可执行 jar 文件" loading="lazy">
+    <figcaption><a href="https://cdn.metafy.gg/uploads/store/account_attachment/0741a42b-c609-4797-9d19-0e207a53ea24/attachment/8b06fa85b40ff30cceea1a15e29ccccf.png" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <p>然后双击 Toolscreen 的 .jar 文件，按提示点击继续或“是”来完成安装。</p>
+  <p>安装完成后，进入“minecraft”文件夹，打开“options.txt”。找到以 <strong>mouseSensitivity:</strong> 开头的那一行（可以用 Ctrl+F 搜索），复制后面的小数值。</p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-1/img-26.webp" alt="options.txt 中的 mouseSensitivity 字段" loading="lazy">
+    <figcaption><a href="https://cdn.metafy.gg/uploads/store/account_attachment/90b85d4e-bcb8-4bc4-bebd-24bdbda61f5b/attachment/101c1879801597ec6d23e163834d0157.png" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <p>然后访问这个网站：<a href="https://qmaxxen.github.io/Toolscreen-sens-calc/" target="_blank" rel="noopener">https://qmaxxen.github.io/Toolscreen-sens-calc/</a>。把刚才复制的小数值粘贴到第一个输入框。页面会给出两个数值，先复制“New Minecraft sensitivity”下面的值。</p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-1/img-27.webp" alt="Toolscreen Sensitivity Calculator 网页，显示新旧灵敏度与全局灵敏度" loading="lazy">
+    <figcaption><a href="https://cdn.metafy.gg/uploads/store/account_attachment/afb94b3f-ff4b-4a9a-ac11-c09effc52f3e/attachment/7e7b645042e5182350599f0af9af3d37.png" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <p>回到 options.txt，用新的灵敏度替换旧的。<strong>修改后记得保存文件（按 Ctrl+S）。</strong></p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-1/img-28.webp" alt="修改后的 options.txt，mouseSensitivity 已替换为新值" loading="lazy">
+    <figcaption><a href="https://cdn.metafy.gg/uploads/store/account_attachment/dd7dc7aa-0b89-4560-81ea-140b1b0a7dbe/attachment/685e285f3e7c6a0411571bbaf5283b31.png" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <p>然后回到刚才的“minecraft”文件夹（如果已经关闭，就在 Prism 里右键实例 &gt; Folder），进入“config”文件夹，再进入“mcsr”文件夹。用文本编辑器（例如记事本，右键文件选择“打开方式”）打开名为“standardsettings.json”的文件。</p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-1/img-29.webp" alt="standardsettings.json 中的 mouseSensitivity 字段，已改为 0.02291165" loading="lazy">
+    <figcaption><a href="https://cdn.metafy.gg/uploads/store/account_attachment/d002bdb8-c038-4295-99fd-f97af6b1d888/attachment/387756fd6db5543c114afcb9188cf6ae.png" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <p>和 options.txt 一样，找到“mouseSensitivity”字段，把这里的灵敏度替换成刚才从网站复制的值。同样，<strong>关闭文件前先保存（按 Ctrl+S）。</strong></p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-1/img-30.webp" alt="standardsettings.json 中鼠标灵敏度数值的特写" loading="lazy">
+    <figcaption><a href="https://cdn.metafy.gg/uploads/store/account_attachment/4ede372c-2f48-4e84-ba82-9b8d3708003b/attachment/1cbadd68051f8e02a4225db670189245.png" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <p>现在配置 Ninjabrain Bot（如果还没运行就先运行）。点击 Ninjabrain Bot 窗口右上角的齿轮。下面很多设置并非必需，但强烈推荐设置。</p>
+  <ul>
+    <li>在“Basic”标签页，把“View type”改为“Detailed”。</li>
+    <li>在“Advanced”标签页，启用“Show angle errors”与“Display negative coords in a different color”。</li>
+    <li>在“Hotkeys”里：</li>
+    <li>把“Change the last angle by +0.01”绑定到右方向键，把“Change the last angle by -0.01”绑定到左方向键。</li>
+    <li>专门使用左右方向键并非必需，它们只是帮助学习像素完美测量流程。</li>
+    <li>给“Reset”设置一个不会误按的快捷键。</li>
+    <li>在“OBS overlay”标签页，选择“Enable overlay”。</li>
+    <li>在“Optional features”下：</li>
+    <li>启用“General”标签页下的全部选项。</li>
+    <li>在“Angle adjustment”标签页，选择“Number of adjustments”与“Tall resolution”。</li>
+    <li>在“Boat measurement”标签页：</li>
+    <li>选择“Enable boat measurements”。</li>
+    <li>在“Sensitivity 1.13+”字段，再次粘贴前面计算器给出的数值。</li>
+    <li>把“Default boat mode”改为“Green boat (with a boat angle of 0)”。</li>
+  </ul>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-1/img-31.webp" alt="Ninjabrain Bot 的 Boat measurement 设置页面，已启用 Enable boat measurements" loading="lazy">
+    <figcaption><a href="https://cdn.metafy.gg/uploads/store/account_attachment/51755ea8-012d-491e-a452-c6bf685f4b17/attachment/84ee90b11c23c5ad8e3453b9faa2a75d.png" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <p>检查所有设置后，关闭并重新打开 Ninjabrain Bot。然后按下分配给“Reset”的快捷键。如果角落的小船图标变绿，就最小化 Ninjabrain Bot，让它在后台运行，然后继续设置。</p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-1/img-32.webp" alt="Ninjabrain Bot 主窗口，小船图标与坐标、角度读数" loading="lazy">
+    <figcaption><a href="https://cdn.metafy.gg/uploads/store/account_attachment/0bb99174-4107-4f00-b055-c2696dbda25b/attachment/283d5c917cf1e7e6d9c96ed825b077c0.png" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <p>回到灵敏度计算网页，复制“Global Toolscreen sensitivity”下面的数值。</p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-1/img-33.webp" alt="Toolscreen Sensitivity Calculator 页面中的 Global Toolscreen sensitivity 数值" loading="lazy">
+    <figcaption><a href="https://cdn.metafy.gg/uploads/store/account_attachment/ffa4b085-5ef0-4684-a408-cd5eaf53bbc5/attachment/b62539058b660432cae39272771f93eb.png" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <p>然后通过 Prism 启动游戏。如果 Toolscreen 安装正确，启动时右上角会显示提示信息。</p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-1/img-34.webp" alt="游戏启动时右上角显示的 Toolscreen 提示信息" loading="lazy">
+    <figcaption><a href="https://cdn.metafy.gg/uploads/store/account_attachment/833e2781-c2ca-4583-805e-ba3ec7cab838/attachment/054bb5e36a5bc55c1b8f7b7569d7ca05.png" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <p>按提示操作，<strong>按下 Ctrl+I</strong>，应该能看到类似下面的界面（具体样式可能与最新版 Toolscreen 略有不同）：</p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-1/img-35.webp" alt="Toolscreen 的按键与缩放模式说明界面" loading="lazy">
+    <figcaption><a href="https://cdn.metafy.gg/uploads/store/account_attachment/8c781905-62fa-48a8-bd09-b24c3f4daea5/attachment/7fee0deb081a8f18fcb939665fdc370a.png" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <p>注意这里的“Hotkey”列。如果这些快捷键与你游戏内设置的按键冲突，先把它们改成任意未使用的键。它们的用途会在本指南后面说明。</p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-1/img-36.webp" alt="Toolscreen 界面中的快捷键列表与缩放模式" loading="lazy">
+    <figcaption><a href="https://cdn.metafy.gg/uploads/store/account_attachment/182d1abe-532f-4545-bba8-ca7b9486e53c/attachment/1ee767a28d57d794ec195bdaa2338963.png" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <p>然后右键“Global:”滑块，按 Ctrl+V 粘贴灵敏度计算器给出的数值。最后把“EyeZoom:”滑块调低一些（不用太纠结，之后可以再改）。</p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-1/img-37.webp" alt="Toolscreen 的 Global 与 EyeZoom 滑块设置" loading="lazy">
+    <figcaption><a href="https://cdn.metafy.gg/uploads/store/account_attachment/82ac2bdd-62de-498d-862a-3f565a2bc1b0/attachment/e9e55d661c13ff00b7566cda2b7e900b.png" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <p>刚才做的事情，本质上是把游戏文件里的 Minecraft 灵敏度下调到固定值（0.02291165）。这个数值让像素完美测量可以正常工作，所以<strong>绝对不能改动</strong>（无论是在 Options &gt; Controls &gt; Mouse Settings... 里的游戏内滑块，还是在 StandardSettings 里）。强迫你适应这个新灵敏度显然不理想，所以我们用 Toolscreen 在外部把灵敏度调回你习惯的效果。这样既能做像素完美测量，又能继续使用你想要的灵敏度。以后如果想换灵敏度，<strong>要改 Toolscreen 里的“Global”滑块，不要改游戏内选项或 StandardSettings。</strong></p>
+
+  <p>像素完美测眼所需的设置到此完成。现在用创造模式新建一个世界（一定要<em>新建世界</em>，这样 StandardSettings 才会生效！），然后再次用 MiniPracticeKit 进入 Nether Exit 阶段。</p>
+
+  <p>扔末影之眼前，需要把玩家视角角度设置成标准、可预测的值，Ninjabrain Bot 才能给出准确结果。因为我们使用的是计算器网页给出的特定灵敏度（俗称“god sens”），速通中唯一可能破坏这种可预测性的情况，是<strong>在此之前驾驶过船（也就是在船里按过 A 或 D）。</strong></p>
+  <p>因此：</p>
+  <ul>
+    <li><strong>如果物品栏里有船</strong>，把它放下来，进入再离开，过程中不要按 A 或 D。</li>
+    <li><strong>如果之前完全没有进过船</strong>，只需在扔眼前完全站定<strong>至少 1 秒</strong>（一般来说，物品栏里有船的话，直接按上面的方法用一次更稳妥）。想知道原因可以看这个视频：<a href="https://youtu.be/uBqAeZMlEFQ" target="_blank" rel="noopener">https://youtu.be/uBqAeZMlEFQ</a>。</li>
+    <li><strong>如果之前用过船，但船后来丢了</strong>，最好新做一条船，进入再离开。</li>
+    <li>如果因为某些原因做不了新船，请看页面底部的常见问题该怎么处理。</li>
+  </ul>
+
+  <p>确认视角正确后，就可以制作并扔出末影之眼。扔出后等它升到最高点，直接盯着眼睛并暂停游戏。进入 Options，把视场角降到最低，然后按 J。你的画面应该类似下面这样（如果没有，按 Ctrl+I 查看 EyeZoom 快捷键被改成了什么，并按下对应按键）：</p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-1/img-38.webp" alt="EyeZoom 模式下放大后的末影之眼与准星" loading="lazy">
+    <figcaption><a href="https://cdn.metafy.gg/uploads/store/account_attachment/1bd74388-4ab1-4c03-84ff-dbef894b1e23/attachment/7abe1069407d5ef63410b2d76a13eadd.png" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <p>目标是让准星对准下面描述的位置：</p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-1/img-39.webp" alt="末影之眼像素对齐示意：准星对准眼睛中间像素的左边缘" loading="lazy">
+    <figcaption><a href="https://cdn.metafy.gg/uploads/store/account_attachment/9b0cc62d-c5e7-4cfb-9b3e-d3cf2e236490/attachment/be482fd19e0dd6c9f3e909435039dd85.jpg" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <p>准星应当与眼睛中间像素的左边缘对齐。</p>
+  <p>要做到这种对齐，需要使用<em>暂停缓冲</em>：快速按两下 Escape 解除暂停再暂停。在两次暂停之间移动鼠标，把准星对齐。如果移动鼠标时总是太快或太慢，可以调整 Toolscreen 设置里的 EyeZoom 滑块（按 Ctrl+I）。</p>
+  <p>目标是靠近到左侧窗口中的某个数字与正确像素对齐。下图里红线标出正确像素，左侧的 10 正好对齐。</p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-1/img-40.webp" alt="暂停缓冲对齐像素的示例，左侧数字 10 与正确像素对齐" loading="lazy">
+    <figcaption><a href="https://cdn.metafy.gg/uploads/store/account_attachment/38e2cc63-e325-4dbc-b47d-46ac6de05068/attachment/3120c3c70d08dbfdec81db2db068b8b2.png" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <p>当某个数字对齐后，记下它是哪一侧的哪个数字。然后解除暂停，<strong>按住 F3 键再按 C</strong>。完成后，Ninjabrain Bot 应该会在角落弹出，给出它认为的要塞坐标。</p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-1/img-41.webp" alt="按 F3+C 后 Ninjabrain Bot 显示要塞坐标结果" loading="lazy">
+    <figcaption><a href="https://cdn.metafy.gg/uploads/store/account_attachment/4881f306-e8cb-4704-8e6d-1b72bcd4c6b4/attachment/82fd5e1a900ab4db03e15a1ff5977831.png" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <p>如果 Ninjabrain Bot 没有出现，请查看下面的常见问题排查。</p>
+
+  <p>记住与正确像素对齐的数字，接下来<strong>调整测量值</strong>。正确数字在哪一侧，就按对应方向的方向键。上面示例中左侧的 10 对齐，所以我会<strong>按左方向键 10 次</strong>。“Angle”旁边的数字应该等于调整次数。</p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-1/img-42.webp" alt="Ninjabrain Bot 的 Angle 数值与左侧对齐数字 10 的示例" loading="lazy">
+    <figcaption><a href="https://cdn.metafy.gg/uploads/store/account_attachment/1e2d724b-3025-4391-8c3a-afa1b2ee20c0/attachment/085d574e5fb33ccc74e076207acf9b6d.png" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <p>下面是右侧对齐的示例。这个情况下要<strong>按右方向键 11 次</strong>。</p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-1/img-43.webp" alt="像素对齐在右侧的示例，需要按右方向键 11 次" loading="lazy">
+    <figcaption><a href="https://cdn.metafy.gg/uploads/store/account_attachment/cade9396-2804-41cd-a7d8-c39d151fc6b8/attachment/4e17736b45de8e194c962088188168a9.png" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <p>在游戏聊天栏输入 <strong>/locate stronghold</strong>，确认计算器结果是否接近。注意 /locate 给出的是要塞起始区块中心（区块坐标 8,8）的坐标，而 Ninjabrain Bot 给出的是<em>起始楼梯</em>（区块坐标 4,4）的精确坐标。<strong>用 Ninjabrain Bot 定位要塞时，还应参考 F3 菜单里的“Block:”一行</strong>，因为“XYZ:”一行会把负坐标显示错。</p>
+  <p>在实际速通中赶往要塞时，可以垂直向下看，再按一次 F3+C，让 Ninjabrain Bot 根据当前位置更新距离与角度。</p>
+  <p>Ninjabrain Bot 显示的百分比表示它对给定坐标的置信度。上面的示例中，它有 100% 的把握。如果你遇到置信度不高的情况（下图里 Ninjabrain Bot 在几个可能的调整值之间摇摆），就<strong>向任意方向转 90 度并移动几格</strong>（下图里 Ninjabrain Bot 建议向左 1 格或向右 2 格以提高把握），然后再次<strong>进出船，或者站定 1 秒，测量下一颗眼睛</strong>。要冒多大风险由你决定；为了稳妥，顶尖玩家通常接受<strong> 95% 以上</strong>的置信度。</p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-1/img-44.webp" alt="Ninjabrain Bot 在多个可能调整值之间摇摆时的置信度列表" loading="lazy">
+    <figcaption><a href="https://cdn.metafy.gg/uploads/store/account_attachment/a0cfdd1c-c06f-4e89-9c5e-70f1787160c6/attachment/77864ade7d776c44e2b5dcea9cae6353.png" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <p>测量时，眼睛有时会在两个可能的调整值之间跳动，而你根本没动鼠标。这俗称“眼抖”（eye wiggle），通常不用担心：你使用的设置允许左右各至少 1 个像素的误差而不出问题。不过，如果你学会在眼抖时判断正确的调整值，就能修改设置，提高 Ninjabrain Bot 的平均置信度。</p>
+  <p>关于如何应对眼抖，请看：<a href="https://frontcage.com/t/what-to-do-about-eye-wiggle/14" target="_blank" rel="noopener">https://frontcage.com/t/what-to-do-about-eye-wiggle/14</a>。熟悉并练到对测量有把握后，进入 Ninjabrain Bot 设置 &gt; Optional features &gt; Boat measurements，把<strong>“Standard deviation for boat throws”改成 0.0007</strong>（小数点后<strong>三个零</strong>，请再确认一遍）。</p>
+
+  <h3>Toolscreen</h3>
+  <p>放大眼睛的原理是<em>改变 Minecraft 窗口大小</em>，把它拉得非常高。Toolscreen 还能用其他方式调整窗口大小，按 Ctrl+I 可以查看或修改触发各模式的快捷键：</p>
+  <ul>
+    <li>“Thin”适合主世界部分会讲的<em>无地图埋藏的宝藏</em>策略。这个模式还提供若干放大镜，对高分辨率显示器的用户特别有用（与游戏界面和 F3 不同，饼图不会随显示器分辨率缩放）。</li>
+    <li>“Wide”可以在下界使用，<em>基本去掉屏幕边缘的雾</em>，大幅增加可见范围。</li>
+  </ul>
+  <p>Mac 上的 SlackowWall、Linux 上的 resetti 与 waywall 也能实现同样效果。</p>
+
+  <p>我还会介绍 Toolscreen 的另外两个功能。在 Toolscreen 设置里进入 Advanced，再进入 Settings。这里的 FPS Limit 滑块应设为 Unlimited 以外的值（我一般推荐 500 FPS），避免电脑上其他程序被抢光显卡资源（录制、直播或共享屏幕时尤其有用）。上限越高，操作响应的体验越好，与显示器刷新率无关。</p>
+  <p>接着进入 Input 标签页，再进入 Keyboard。勾选 Enable Key Rebinding，然后点击 Open Keyboard Layout。</p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-1/img-45.webp" alt="Toolscreen 的键盘布局窗口，可重新绑定 Minecraft 硬编码的按键" loading="lazy">
+    <figcaption><a href="https://cdn.metafy.gg/uploads/store/account_attachment/017b4fb3-0b9e-494a-badb-19c14a1d70e6/attachment/8d64c8e76d1f7d4c1f19a6f944035f24.png" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <p>在这里可以重新绑定 Minecraft 硬编码的按键，例如 F3 及其组合键（F3+C、F3+B、Shift+F3 等），以及物品栏相关的 Shift/Ctrl/Tab。上面的例子把 F3 与 R 互换：右键点击 R 键，把“Triggers”改成 F3（如果你的物理键盘没有 F3 键可按，选择“Custom”并在列表里找到它）。</p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-1/img-46.webp" alt="把 F3 与 R 键互换的重绑定设置" loading="lazy">
+    <figcaption><a href="https://cdn.metafy.gg/uploads/store/account_attachment/22c690b6-0ae2-4707-a8e4-6b9fd20f41b2/attachment/c6ded7073d61123dbcc4bfc8c3c59b48.png" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <p><strong>做任何重绑定都要遵守规则。</strong>强烈建议把原来的 F3 键与重绑后的键互换（如上面的例子与 R 互换），避免重复绑定。重绑的一般规则如下：</p>
+  <ul>
+    <li>每个游戏输入只能对应一个按键，每个按键也只能触发一个游戏输入（简单说：按上面的方法互换）。</li>
+    <li>F3 组合键（例如 F3+C、Shift+F3）不能绑定到<strong>单个按键</strong>。</li>
+    <li>输入必须是按键，不能是滚轮滚动之类的方式。</li>
+    <li>把“Attack/Destroy”或“Use Item/Place Block”重绑到键盘按键上当作自动点击器使用，是不允许的。</li>
+  </ul>
+  <p>Toolscreen 能做的事情远不止本指南介绍的内容。更多用法以及故障排查用的 Discord 链接，请看 Toolscreen 的 GitHub：<a href="https://github.com/jojoe77777/Toolscreen/" target="_blank" rel="noopener">https://github.com/jojoe77777/Toolscreen/</a>。</p>
+
+  <h2>验证</h2>
+  <p>如果你读到这里，干得漂亮，你已经走在成为优秀玩家的路上。如果想把自己的成绩提交到 speedrun.com，只需要一局完整的录像，并在录像中某个时刻展示完整的 F3 界面，同时在提交描述里附上世界种子（速通结束后在游戏聊天栏输入 <strong>/seed</strong>）。注意输入 /seed 后聊天栏会出现一个按钮，强烈建议点击它，并按提示在录像结尾走完页面，以证明成绩真实。精简版 speedrun.com 规则见 <a href="https://www.speedrun.com/mc?rules=game" target="_blank" rel="noopener">https://www.speedrun.com/mc?rules=game</a>，也可以在 speedrun.com 页面点击“Show rules”查看。再次提醒，<strong>实例里安装了 MCSR Ranked 会让所有成绩无法在 speedrun.com 通过审核！</strong></p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-1/img-47.webp" alt="speedrun.com 提交页面与规则入口" loading="lazy">
+    <figcaption><a href="https://lh7-rt.googleusercontent.com/docsz/AD_4nXcXK4b34ERNiGNVOjm4bfsbn74H7gcKugSrAocydLfdE-Q0rwco7sBqtAyGqYJKA9-Pmz7yFT0gXNmo5Jfm3n5xZNy91JtP-mYfWrWtge7XBrtuT2kdD0tpfB0YVSKzG5_UF9Qc?key=m_IQLrK6H5ifnXYp1GiRkg" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <p>如果跑进 13 分钟以内，需要提交额外证明才能在 speedrun.com 通过审核。提交方法的说明见这段视频：<a href="https://youtu.be/z2n2fCV1GY0" target="_blank" rel="noopener">https://youtu.be/z2n2fCV1GY0</a>。</p>
+
+  <h3>录制</h3>
+  <p>要正确录制 Minecraft，推荐使用 <strong>OBS Studio</strong>：<a href="https://obsproject.com/" target="_blank" rel="noopener">https://obsproject.com/</a>。下载安装并完成设置流程。</p>
+  <p>要让 Minecraft 出现在 OBS 里，点击“Sources”面板的 + 按钮，选择“Game Capture”。在类似下图的“Properties”窗口里，把“Mode”改成“Capture specific window”，然后在“Window”下选择 Minecraft。</p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-1/img-48.webp" alt="OBS 的 Game Capture 属性窗口，设置为捕获 Minecraft 窗口" loading="lazy">
+    <figcaption><a href="https://lh7-rt.googleusercontent.com/docsz/AD_4nXfL9iQVAfYPhwcxUWjzivEvxiS6xcI3RbXQ8O_No6MgWg4IwWI9pSnilY_QrbenJcJGWkzeB_CkbUT2iUY9xsP9KO8KEuKJyoJljC6ZVxMOMbPWWN48lQDd3wBwK55gZBXNJKpX?key=m_IQLrK6H5ifnXYp1GiRkg" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <p>然后点击 <strong>Start Recording</strong>。录制文件可以通过 File &gt; Show Recordings 查看。</p>
+
+  <h3>OBS 额外提示</h3>
+  <p>有些人会在 OBS 里为 SeedQueue 种子墙重置和正常游玩设置不同场景，一般借助一个叫 <strong>Jingle</strong> 的工具完成，下载地址：<a href="https://github.com/DuncanRuns/Jingle/releases/latest" target="_blank" rel="noopener">https://github.com/DuncanRuns/Jingle/releases/latest</a>。</p>
+  <p>下载并运行 Jingle，进入 OBS 标签页，按提示操作。完成后 OBS 里会出现一些新场景，其中我们关心的是 Playing 与 Walling 场景；Jingle 会根据你正在游玩还是在种子墙上重置自动切换。你可以按需调整这些场景。</p>
+  <p>在 OBS 里点击右下角的“Settings”。以下设置建议确认无误，以获得最佳性能：</p>
+  <ul>
+    <li>左侧“Output”标签页：</li>
+    <li>把“Output Mode”改为“Advanced”。</li>
+    <li>在“Streaming”与“Recording”标签页里，把“Video Encoder”改成可用的 H.264 选项，例如“NVIDIA NVENC H.264”“AMD HW H.264 (AVC)”“QuickSync H.264”等。不推荐 x264 编码器，尤其是 Minecraft。</li>
+    <li>在“Recording”标签页，把“Rate Control”改成“CQP”获得更高画质，或“CBR”获得更好性能。</li>
+    <li>使用 CQP 时，更低的“CQ Level”会提高画质，但文件更大。</li>
+    <li>使用 CBR 时，更高的“Bitrate”会提高画质，但文件更大，也可能影响性能。</li>
+    <li>左侧“Video”标签页：</li>
+    <li>确保“Base (Canvas) Resolution”尽可能高，与显示器分辨率一致。</li>
+  </ul>
+  <p>对于 speedrun.com 审核，录像至少要能在某个时刻清晰读出完整的 F3 界面，画面不能明显卡顿或难以辨认。开始冲榜前先确认录像至少看得清楚。</p>
+
+  <h2>常见问题</h2>
+  <p><strong>Minecraft 崩溃或自动关闭，怎么修？</strong></p>
+  <p>在 Prism 里右键实例，选择“Edit”，点击“Copy”复制日志。如果点击“Edit”后没有看到类似下图的日志，先复现崩溃再查看。</p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-1/img-13.webp" alt="Prism 实例编辑窗口中的日志复制入口" loading="lazy">
+    <figcaption><a href="https://lh7-rt.googleusercontent.com/docsz/AD_4nXfoV0IFSqW5qXVd9WdEBFfW1P5skVLdHuU1g3jisxzer0tRwANqanTTLYIOAO28OJR5UNuSoMgPHpK_ETnstEtsObcdH9wK9Su5mGPb2QJoijbefLux7aFOgP4isj5_O2BE-jA8xw?key=m_IQLrK6H5ifnXYp1GiRkg" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <p>点击 Copy 后访问这个网页：<a href="http://maskers.xyz/log-analysis" target="_blank" rel="noopener">http://maskers.xyz/log-analysis</a>。把日志粘贴到输入框，点击“Find issues”。</p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-1/img-49.webp" alt="Log Analysis 网页，粘贴日志后点击 Find issues" loading="lazy">
+    <figcaption><a href="https://lh7-rt.googleusercontent.com/docsz/AD_4nXe89OlTFK12OyaxAtnPPzSCu1jzevS9OZdRpwgyIFHbMkcWILuqmfyUhtradqgY9TKoOcC7NRycfyCoXgzoRv1UgA-x863glLEoiQ6FiIKekqlXHEvvNilNPlfzYBk72lyaXKJFHQ?key=m_IQLrK6H5ifnXYp1GiRkg" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <p>如果网站的回答没有帮助，一定要在复制日志前先复现崩溃。否则就到 Minecraft Java Speedrunning Discord 的 #public-help 频道求助：<a href="https://discord.com/invite/jmdFn3C" target="_blank" rel="noopener">https://discord.com/invite/jmdFn3C</a>。求助时附上日志和其他明显的错误信息。</p>
+
+  <p><strong>我用笔记本，照本指南设置后性能仍然很差，怎么办？</strong></p>
+  <p>可能是 Java 以及 Minecraft 正在使用核显。试试下面的步骤：</p>
+  <ul>
+    <li>在 Prism 里右键实例，选择“Edit”，进入“Settings”，复制“Java path”字段里的路径。</li>
+    <li>按住 Windows 键按 S 打开搜索，输入“Graphics”，打开显卡设置，界面大致如下图：</li>
+  </ul>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-1/img-50.webp" alt="Windows 显卡设置页面，可添加桌面程序" loading="lazy">
+    <figcaption><a href="https://cdn.metafy.gg/uploads/store/account_attachment/64f1ac5d-7717-4d35-80f7-95f4499908fd/attachment/1cdff1d6340e272f0cb82034022bf821.png" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <ul>
+    <li>点击“Add desktop app”，粘贴刚才从 Prism 复制的 Java 路径。</li>
+    <li>显卡设置里会出现“javaw.exe”条目。点击它，进入“Options”，选择“High performance”，然后“Save”。</li>
+  </ul>
+
+  <p><strong>我没有正版 Minecraft，用的是破解启动器，还能速通吗？</strong></p>
+  <p>你当然可以自行承担风险，想怎么玩就怎么玩。但 speedrun.com 无法验证未使用本指南前面列出的认证启动器、或使用非正版游戏的成绩；MCSR Ranked 也需要有效账户与联网（破解启动器无法提供）。此外，<strong>有些破解启动器已知带有恶意程序</strong>，强烈建议获取正版 Minecraft。</p>
+
+  <p><strong>Ninjabrain Bot、Toolscreen 或 Jingle 打不开，或使用 Jingle、Ninjabrain Bot 时出问题怎么办？</strong></p>
+  <p>尝试下载并运行 Jarfix：<a href="https://github.com/qMaxXen/Jarfix/releases/latest" target="_blank" rel="noopener">https://github.com/qMaxXen/Jarfix/releases/latest</a>。如果无效，按这段视频所示用命令提示符运行 .jar 文件：<a href="https://youtu.be/MhwX8_ohOD8" target="_blank" rel="noopener">https://youtu.be/MhwX8_ohOD8</a>。</p>
+
+  <p><strong>Ninjabrain Bot 的悬浮窗在我调整时更新很慢，怎么加快？</strong></p>
+  <p>用 Toolscreen 的窗口悬浮功能实现。</p>
+  <p>按 Ctrl+I 打开 Toolscreen 设置，进入 Basic，取消勾选“Ninjabrainbot Overlay”。</p>
+  <p>然后进入 Advanced &gt; Window Overlays &gt; Add new，把窗口设为 Ninjabrain Bot，把“Relative To”下拉框改成“Top Left (Screen)”，或其他以“(Screen)”结尾的选项。</p>
+  <p>再进入 Hotkeys 标签页 &gt; Toggle Window Overlays，设置一个开关 Ninjabrain Bot 悬浮窗的快捷键。</p>
+  <p>然后进入 Modes 标签页，选择需要显示 Ninjabrain Bot 的模式（至少应加到 Fullscreen 模式），再进入 Window Overlays，添加 Ninjabrain Bot 窗口悬浮。</p>
+  <p>最后按住 Windows 键按 Tab，添加第二个桌面，再把 Ninjabrain Bot 窗口拖到这个新桌面。</p>
+  <p>这样不用按 F3+C 让 Ninjabrain Bot 显示，改为按你给 Toggle Window Overlays 设置的快捷键。悬浮窗会流畅得多。</p>
+
+  <p><strong>怎么让 Ninjabrain Bot 看起来像我在别的速通玩家那里看到的那样？</strong></p>
+  <p>他们要么按上一个问题的做法在 Toolscreen 里自定义了窗口悬浮，要么用了其他程序改变 Ninjabrain Bot 在录像里的外观，例如 <a href="https://github.com/marin774/Jingle-CalcOverlay-Plugin" target="_blank" rel="noopener">https://github.com/marin774/Jingle-CalcOverlay-Plugin</a>。</p>
+
+  <p><strong>OBS 抓不到游戏画面？</strong></p>
+  <p>先确认游戏没有最小化（在任务栏点击它）。同时确认 Game Capture 属性里选对了窗口。</p>
+  <p>如果还不行，按上面“我用笔记本……”那个问题的步骤操作。如果仍然无效，在 OBS 里：</p>
+  <ul>
+    <li>如果用 Jingle，进入 Tools &gt; Scripts，选择“Regenerate With ‘Window Capture’”。</li>
+    <li>否则点击 Sources 面板的 +，选择“Window Capture”，提示选择窗口时选 Minecraft。</li>
+  </ul>
+  <p>注意 Window Capture 只在 Minecraft <strong>非全屏</strong>时有效；如果在全屏就先切掉（也检查 StandardSettings！）。如果用 Toolscreen，可以给“toggle borderless”设置一个快捷键。这样 Minecraft 看起来是全屏，实际仍是窗口状态，Window Capture 才能工作。</p>
+  <p>如果这样<em>仍然</em>不行，右键 OBS 里的 Window Capture 来源（如果用 Jingle，名字是“Jingle MC Capture W”）点击“Properties”，把“Capture Method”改成“Windows 10 (1903 and up)”。</p>
+
+  <p><strong>为什么新建世界时游戏会在全屏与窗口之间切换？</strong></p>
+  <p>在 StandardSettings 里点击“Fullscreen”右侧的按钮，把它设为 OFF。</p>
+
+  <p><strong>怎么设置其他 Minecraft 版本或速通类别？</strong></p>
+  <p><em>请注意，本指南其余部分都以 1.16.1 Any% Random Seed Glitchless 为准。</em></p>
+  <p>按前面描述的流程操作，在使用 MCSR Mods List 网站时，把 1.16.1 与 Random Seed 换成你选的版本与类别即可。</p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-1/img-51.webp" alt="MCSR Mods List 页面中选择版本与类别，并提示使用 Legacy Fabric" loading="lazy">
+    <figcaption><a href="https://cdn.metafy.gg/uploads/store/account_attachment/b3b0d0a8-68ed-4edb-b8fd-65d82f7ac608/attachment/20df300b379b639a1529661b9add3ef6.png" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <p>注意某些版本会提示使用 Legacy Fabric 实例（见上文）；如果出现提示，点击提供的链接，下载文件名包含所选版本的文件。把这个文件拖进 Prism。在 MCSR Mods List 网站上，这时要点击 <strong>Download zip</strong>，不再下载整合包；解压 zip 到实例的 mods 文件夹（Prism 右键实例 &gt; Folder &gt; minecraft &gt; mods）。</p>
+  <p>SeedQueue 在多数 Minecraft 版本上不可用，StandardSettings 等其他模组的行为也会随版本变化。多数版本的替代方案是 Julti，可在这里设置：<a href="https://youtu.be/_8gQkgZcTKo" target="_blank" rel="noopener">https://youtu.be/_8gQkgZcTKo</a>。</p>
+
+  <p><strong>安装后练习地图没有出现在世界列表里？</strong></p>
+  <p>Windows 可能在解压时弄坏了地图。试着下载并安装 7-Zip：<a href="https://www.7-zip.org/" target="_blank" rel="noopener">https://www.7-zip.org/</a>。然后右键 .zip 时选择这个选项：</p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-1/img-52.webp" alt="7-Zip 右键菜单中的解压选项" loading="lazy">
+    <figcaption><a href="https://lh7-rt.googleusercontent.com/docsz/AD_4nXfZ4bgUhkn6W3HsXTaHM2FyXLG_rmges-pwQ0BlxLO0jLl_1oi0wS2Jit2h1ku3nKGSA4sjMfFeDTtJ94zcTcg1WCwSWWm5-KGUcMmv5ymGf7FxcfGKWXHAHGEcGgDRnpd4yyVWqQ?key=m_IQLrK6H5ifnXYp1GiRkg" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <p>同时确认文件夹结构与下图一致：</p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-1/img-53.webp" alt="练习地图正确的文件夹结构示例" loading="lazy">
+    <figcaption><a href="https://lh7-rt.googleusercontent.com/docsz/AD_4nXfSQwVvGj5FUO3mJQskhfcb5wuBz35fxwjJfQdtS0PyUC_n4crlYasS0BS59FNMcF1NzrPklTR8sG0Ho2no36L7Ew739hEFVvkXzSfwYgy8S0PXp1CIVVQbYLnZXIrbT02-z9qGqA?key=m_IQLrK6H5ifnXYp1GiRkg" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <p><strong>用 SeedQueue 重置时电脑很吵、很热，有问题吗？</strong></p>
+  <p>不一定。这只是 SeedQueue 在充分发挥 CPU 性能。CPU 厂商会设定安全的最高温度，并在过高时降低性能以避免热损坏。如果仍不放心，可以检查电脑散热，或在 SeedQueue 选项里调低 Max Generating Seeds 相关设置。</p>
+
+  <p><strong>怎么关闭视场角效果或下界传送门的扭曲效果？</strong></p>
+  <p>如果你玩 MCSR Ranked，进入 Options &gt; Book &amp; Quill &gt; Extra Options Ranked。</p>
+  <p>否则回到 MCSR Mods List 网站：<a href="https://mods.tildejustin.dev" target="_blank" rel="noopener">https://mods.tildejustin.dev</a>。再次点击“Select recommended”，但在点击“Download modpack”之前，确保在模组列表里勾选 <strong>Extra Options</strong>。</p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-1/img-54.webp" alt="在模组列表里勾选 Extra Options" loading="lazy">
+    <figcaption><a href="https://cdn.metafy.gg/uploads/store/account_attachment/7a5ff48a-968f-48ef-8342-87db3ae6b81b/attachment/a8f46d0a88983d9044c5d37c86154faa.png" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <p>然后按前面介绍的方法，用整合包文件更新实例（Prism 右键实例 &gt; Edit &gt; Modrinth &gt; Update From File，找到刚下载的整合包）。重新启动后，Options &gt; Book &amp; Quill 里就会出现 Extra Options。</p>
+
+  <p><strong>关于审核的重要提醒：</strong>如果你选择用 Extra Options 降低视场角效果，就不能使用那些离开该模组就无法完成的技术，例如：</p>
+  <ul>
+    <li>在下界传送门里测眼</li>
+    <li>穿着灵魂疾行靴站在灵魂沙上测眼</li>
+  </ul>
+  <p>如果不遵守，提交到 speedrun.com 的成绩会被拒绝。</p>
+
+  <p><strong>怎么方便或自动删除旧世界？</strong></p>
+  <p>管理旧世界的最好方式是下载并运行 Jingle：<a href="https://github.com/DuncanRuns/Jingle/releases/latest" target="_blank" rel="noopener">https://github.com/DuncanRuns/Jingle/releases/latest</a>。打开后点击“Clear Worlds”。</p>
+  <p>要自动删除，安装 Jingle WorldBopper 插件。安装与设置见：<a href="https://github.com/marin774/Jingle-WorldBopper-Plugin" target="_blank" rel="noopener">https://github.com/marin774/Jingle-WorldBopper-Plugin</a>。</p>
+
+  <p><strong>允许使用哪些资源包？</strong></p>
+  <p>speedrun.com 允许的资源包修改列在完整规则 A.4 节：<a href="https://www.minecraftspeedrunning.com/public-resources/rules" target="_blank" rel="noopener">https://www.minecraftspeedrunning.com/public-resources/rules</a>。为稳妥起见，直接用原版资源包。</p>
+  <p>目前 MCSR Ranked 没有白名单外部资源包，但 MCSR Ranked 模组设置里提供许多辅助功能（在游戏内 Ranked 主界面点击 Settings）。</p>
+
+  <p><strong>怎么设置多人合作速通？</strong></p>
+  <p>使用下面工具中的<strong>一个</strong>：</p>
+  <ul>
+    <li>Bore：<a href="https://www.youtube.com/watch?v=8NYvWOt42kg" target="_blank" rel="noopener">https://www.youtube.com/watch?v=8NYvWOt42kg</a></li>
+    <li>或 Jingle Easy Co-op 插件：<a href="https://github.com/DuncanRuns/Jingle-Easy-Coop" target="_blank" rel="noopener">https://github.com/DuncanRuns/Jingle-Easy-Coop</a></li>
+    <li>或 e4mcbiat：<a href="https://github.com/DuncanRuns/e4mcbiat" target="_blank" rel="noopener">https://github.com/DuncanRuns/e4mcbiat</a></li>
+  </ul>
+  <p>注意后两个需要较新的系统级 Java，安装方法见上一个问题。</p>
+
+  <p><strong>如果测眼时船丢了、做不了新船怎么办？</strong></p>
+  <p>在 Ninjabrain Bot 选项 &gt; Advanced，把“Standard deviation (1.13+)”改成 0.007。Optional features &gt; Boat measurement，给“Indicate boat angle reset on next F3+C”设置一个快捷键。这个快捷键会让 Ninjabrain Bot 的小船图标在绿、蓝、灰之间切换。如果船丢了又做不了新船，测眼前<strong>按两次这个快捷键，把图标切到灰色。</strong></p>
+  <ul>
+    <li>使用正确灵敏度（0.02291165）时，蓝色小船基本没有用处。</li>
+    <li>绿色小船表示 Ninjabrain Bot 认为你的视角正确，可以开始测眼。</li>
+    <li>灰色小船表示 Ninjabrain Bot 可以在不依赖你的灵敏度的情况下测眼。测量置信度平均会更低，通常需要测两颗眼睛才能得到较高置信度。</li>
+  </ul>
+
+  <p><strong>我按像素完美测眼设置后，Ninjabrain Bot 给出的坐标不对，哪里做错了？</strong></p>
+  <p>像素完美的设置与流程非常具体（毕竟是“像素完美”），很容易漏掉细节。最好的做法是在 Minecraft Java Speedrunning Discord 的 #public-help 频道求助：<a href="https://discord.com/invite/jmdFn3C" target="_blank" rel="noopener">https://discord.com/invite/jmdFn3C</a>。</p>
+  <p>常见问题包括：</p>
+  <ul>
+    <li>调整测量值的方法不对。看看设置视频结尾，了解如何读投影窗口并调整。</li>
+    <li>Ninjabrain Bot 与 standardsettings.json 里的鼠标灵敏度不一致。</li>
+    <li>没有把视场角设为 30。</li>
+    <li>没有正确处理不同步（<a href="https://youtu.be/uBqAeZMlEFQ" target="_blank" rel="noopener">https://youtu.be/uBqAeZMlEFQ</a>），或重置视角角度的方法不对。</li>
+  </ul>
+
+  <p><strong>怎么像其他玩家那样放大 F3 界面的其他部分？</strong></p>
+  <p>一般在 Toolscreen 里完成（见 Advanced &gt; Mirrors）。需要帮助或想参考别人的配置，可以加入 Toolscreen 的 Discord。在 Linux（Wayland）上可以用 waywall：<a href="https://tesselslate.github.io/waywall/02_waywall_mirror.html" target="_blank" rel="noopener">https://tesselslate.github.io/waywall/02_waywall_mirror.html</a>。</p>
+
+  <p><strong>怎么让速通一开始就用指定的 F3 饼图？</strong></p>
+  <p>在 StandardSettings 里搜索“Pie Directory”。这里填什么取决于你要的饼图，常见目录有：</p>
+  <ul>
+    <li>无地图埋藏的宝藏与预先导航：<strong>root.gameRenderer.level.entities</strong></li>
+    <li>要塞与村庄的饼图侦察：<strong>root.tick.level.entities.blockEntities</strong></li>
+  </ul>
+  <p>其他饼图目录可以在游戏内查看：</p>
+
+  <figure>
+    <img src="/assets/mcsr/chapter-1/img-55.webp" alt="Minecraft F3 饼图界面，显示各类实体的占比" loading="lazy">
+    <figcaption><a href="https://lh7-rt.googleusercontent.com/docsz/AD_4nXdzT_i08NxS3kSVNAZ5WjT6teuK9V8hyBjlvOe9DRrO514fjzwWmCC7iF871cQd9bSgPSPcalz15rwikCJnXCCKIZK2m2AXvC7aFrSPXFiD2qQTFUdFo0-WdNFCj4Hx73CSoX59Zg?key=m_IQLrK6H5ifnXYp1GiRkg" target="_blank" rel="noopener">查看原图</a></figcaption>
+  </figure>
+
+  <p><strong>如果这里没有你要的答案，请到 Minecraft Java Speedrunning Discord 的 #public-help 频道求助：</strong><a href="https://discord.com/invite/jmdFn3C" target="_blank" rel="noopener">https://discord.com/invite/jmdFn3C</a>。</p>
+
+  <h2>鸣谢</h2>
+  <p>以下是本指南提到其软件或成果的 Minecraft 速通社区成员：</p>
+  <p>tildejustin：MCSR Mods List</p>
+  <p>RedLime 与 OliverMCSR：MCSR Ranked</p>
+  <p>KingContaria：SeedQueue 与 StandardSettings</p>
+  <p>maskers：SeedQueue 设置计算器与日志分析工具</p>
+  <p>MCSR 练习地图：<a href="https://github.com/Dibedy/The-MCSR-Practice-Map?tab=readme-ov-file#credits" target="_blank" rel="noopener">https://github.com/Dibedy/The-MCSR-Practice-Map?tab=readme-ov-file#credits</a></p>
+  <p>Knawk：MiniPracticeKit</p>
+  <p>Ninjabrain：Ninjabrain Bot</p>
+  <p>jojoe77777：Toolscreen</p>
+  <p>DuncanRuns：Jingle 与 Julti</p>
+  <p>Slackow：SlackowWall</p>
+  <p>tesselslate：resetti 与 waywall</p>
+  <p>qMaxXen：Jarfix 与 Toolscreen 灵敏度计算器</p>
+  <p>repeater64：MPK 编辑器</p>
+  <p>FlaxyB：macOS 设置与像素完美测眼指南</p>
+  <p>Saanvi：Linux 指南</p>
+  <p>Char：不同步视频</p>
+  <p>r0hkx：眼抖处理指南</p>
+  <p>Ismexion 与 r0hkx：speedrun.com 提交视频</p>
+  <p>montage：像素完美测眼指南、Bore 设置视频，以及对本指南的帮助</p>
+  <p>montage、olock 与 maskers：对本指南的帮助</p>
+
+  <div class="chapter-footer">
+    <span>原文：<a href="https://metafy.gg/guides/view/ultimate-minecraft-speedrun-guide-cIzfjeTmwOm/chapter-1-setup-and-introduction-to-minecr-27gkaYtpx61" target="_blank" rel="noopener">Chapter 1: Setup &amp; Introduction to Minecraft Speedrunning</a></span>
+    <span>原文作者：Couriway｜本章内容主要由 draconix 制作｜抓取日期：2026-10-30</span>
+    <span>本文为非官方中文翻译。</span>
+  </div>
+
+  <nav class="chapter-nav" aria-label="章节导航">
+    <a href="/mcsr/chapter-0/">← 上一章：第 0 章 序章</a>
+    <a href="/mcsr/">返回目录</a>
+    <a href="/mcsr/chapter-2/">下一章：第 2 章 重置与主世界 →</a>
+  </nav>
+</main>
+
+<footer class="site-footer">
+  <span>© 2026 FEITENG</span>
+  <nav>
+    <a href="https://github.com/FEITENG-0828/feiteng-0828.github.io" target="_blank" rel="noopener">GitHub 仓库</a>
+    <a href="https://github.com/FEITENG-0828" target="_blank" rel="noopener">GitHub 主页</a>
+  </nav>
+</footer>
+
+</body>
+</html>
