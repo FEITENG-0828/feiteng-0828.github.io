@@ -536,3 +536,298 @@ body.theme-end {
   --tardis-lamp: #ffc42b;
   --guide-accent-soft: rgba(199, 54, 255, 0.16);
 }
+
+/* Neuro 分区 */
+body.theme-neuro,
+body.theme-neuro-evil {
+  --neuro-pink: #ff8ab6;
+  --neuro-crimson: #ff667c;
+  --neuro-violet: #deb8f1;
+  --neuro-green: #86d49a;
+}
+
+body.theme-neuro {
+  --tardis-bg: #140e18;
+  --tardis-line: #7a5c84;
+  --tardis-text: #f8eef6;
+  --tardis-text-dim: #ad9ab4;
+  --tardis-ice: #ff8ab6;
+  --tardis-lamp: #f8e0c7;
+  --guide-accent-soft: rgba(255, 138, 182, 0.14);
+}
+
+body.theme-neuro-evil {
+  --tardis-bg: #150c10;
+  --tardis-line: #8a555f;
+  --tardis-text: #f7eceb;
+  --tardis-text-dim: #b49ba0;
+  --tardis-ice: #ff667c;
+  --tardis-lamp: #f8e0c7;
+  --guide-accent-soft: rgba(255, 102, 124, 0.14);
+}
+
+.neuro-shell {
+  width: 100%;
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 0 1.5rem 3rem;
+}
+
+.neuro-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1.25rem;
+  margin: 0 0 1rem;
+  color: var(--tardis-text-dim);
+  font-size: 0.85rem;
+}
+
+.neuro-intro {
+  margin: 0 0 2rem;
+  color: var(--tardis-text-dim);
+  font-size: 0.92rem;
+}
+
+.song-group {
+  margin: 0 0 2rem;
+}
+
+.song-group-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.35rem 0.75rem;
+  margin: 0 0 0.75rem;
+}
+
+.song-group-name {
+  font-size: 1.05rem;
+  letter-spacing: 0.06em;
+}
+
+.song-group-note {
+  color: var(--tardis-text-dim);
+  font-size: 0.8rem;
+}
+
+.song-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.song-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.8rem 1rem;
+  border: 1px solid var(--tardis-line);
+  border-radius: 12px;
+  background: rgba(0, 0, 0, 0.18);
+  color: var(--tardis-text);
+  text-decoration: none;
+  transition: border-color 0.18s ease, background 0.18s ease;
+}
+
+.song-row:hover,
+.song-row:focus-visible {
+  border-color: var(--tardis-ice);
+  background: var(--guide-accent-soft);
+}
+
+.song-row-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  min-width: 0;
+}
+
+.song-row-name {
+  font-size: 1rem;
+  letter-spacing: 0.02em;
+}
+
+.song-row-sub {
+  color: var(--tardis-text-dim);
+  font-size: 0.8rem;
+}
+
+.song-length {
+  color: var(--tardis-text-dim);
+  font-size: 0.82rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.artist-tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.12rem 0.55rem;
+  border: 1px solid var(--tardis-line);
+  border-radius: 999px;
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+  color: var(--tardis-text-dim);
+}
+
+.artist-tag.is-neuro {
+  color: var(--neuro-pink);
+  border-color: rgba(255, 138, 182, 0.5);
+}
+
+.artist-tag.is-evil {
+  color: var(--neuro-crimson);
+  border-color: rgba(255, 102, 124, 0.5);
+}
+
+.artist-tag.is-duet {
+  color: var(--neuro-violet);
+  border-color: rgba(222, 184, 241, 0.5);
+}
+
+.artist-tag.is-vedal {
+  color: var(--neuro-green);
+  border-color: rgba(134, 212, 154, 0.5);
+}
+
+.song-kicker {
+  margin: 0 0 0.4rem;
+  color: var(--tardis-ice);
+  font-size: 0.78rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.song-subtitle {
+  margin: 0 0 0.9rem;
+  color: var(--tardis-text-dim);
+  font-size: 0.92rem;
+}
+
+.song-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0 0 1.5rem;
+}
+
+.lyric {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid var(--tardis-line);
+}
+
+.lyric-line {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 1.25rem;
+  padding: 0.4rem 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.lyric-en,
+.lyric-zh {
+  font-size: 0.96rem;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+
+.lyric-en {
+  color: var(--tardis-text);
+}
+
+.lyric-zh {
+  color: var(--tardis-text-dim);
+}
+
+.lyric-section {
+  margin: 1.4rem 0 0.4rem;
+  color: var(--tardis-ice);
+  font-size: 0.75rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.lyric-note {
+  margin: 1rem 0 0;
+  color: var(--tardis-text-dim);
+  font-size: 0.8rem;
+}
+
+.credit-list {
+  display: grid;
+  grid-template-columns: 6rem minmax(0, 1fr);
+  gap: 0.4rem 1rem;
+  margin: 0;
+}
+
+.credit-list dt {
+  color: var(--tardis-text-dim);
+  font-size: 0.85rem;
+}
+
+.credit-list dd {
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+.song-notes {
+  margin: 2rem 0 0;
+  padding: 0.85rem 1rem;
+  border-left: 3px solid var(--tardis-ice);
+  border-radius: 0 10px 10px 0;
+  background: var(--guide-accent-soft);
+  color: var(--tardis-text-dim);
+  font-size: 0.86rem;
+}
+
+.song-notes p {
+  margin: 0 0 0.4rem;
+}
+
+.song-notes p:last-child {
+  margin-bottom: 0;
+}
+
+.song-footer {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  margin-top: 2.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--tardis-line);
+  color: var(--tardis-text-dim);
+  font-size: 0.8rem;
+}
+
+.song-nav {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 1.5rem;
+  font-size: 0.9rem;
+}
+
+.song-nav a {
+  text-decoration: none;
+}
+
+.song-nav .is-disabled {
+  color: var(--tardis-text-dim);
+}
+
+@media (max-width: 640px) {
+  .song-row {
+    padding: 0.7rem 0.8rem;
+  }
+
+  .lyric-line {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.1rem;
+  }
+
+  .credit-list {
+    grid-template-columns: 5rem minmax(0, 1fr);
+  }
+}
